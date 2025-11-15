@@ -1,0 +1,7304 @@
+{
+  "user_7370336590": {
+    "credits": 1004,
+    "lastRequest": 1762287150198
+  },
+  "user_8227509553": {
+    "cash": 5000,
+    "lastRequest": 1763146012498,
+    "gold": {
+      "currentClaim": null,
+      "ownedClaims": [],
+      "goldOunces": 0,
+      "equipment": {
+        "excavator": 1,
+        "washplant": 1,
+        "durability": 100
+      },
+      "operation": {
+        "endTime": 0,
+        "startTime": 0,
+        "status": "idle"
+      },
+      "stats": {
+        "totalMined": 0,
+        "totalSold": 0,
+        "totalRepairs": 0
+      },
+      "fuel": 1000
+    },
+    "mine": {
+      "currentMiner": "basic",
+      "upgrades": {
+        "speed": 1,
+        "efficiency": 1,
+        "durability": 1
+      },
+      "marketplace": {},
+      "btc": 0.1,
+      "lastActive": 1762658799304,
+      "totalMined": 0.1,
+      "totalSold": 0,
+      "events": [],
+      "purchasedMiners": [
+        "basic"
+      ],
+      "overheatedUntil": 0,
+      "lastMiningStart": 1762658799304,
+      "miningEndTime": 1762660599304,
+      "miningExpectedBTC": 0.1
+    },
+    "lastFreeClaim": 1762825283972,
+    "credits": 3416,
+    "inviteStats": {
+      "totalInvites": 0,
+      "inviteLinks": [
+        "https://t.me/+-ylNi_ZIvMpmOWI1"
+      ]
+    },
+    "shields": 5,
+    "shieldsToRegen": 0,
+    "nextRegenTime": null,
+    "lastKnownName": "Djjdj",
+    "transactions": [
+      {
+        "id": 1763212369092,
+        "date": "2025-11-15T13:12:49.092Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขุดได้จากเครื่องผู้ใช้",
+        "balanceBefore": 3366,
+        "balanceAfter": 3367
+      },
+      {
+        "id": 1763212370141,
+        "date": "2025-11-15T13:12:50.141Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขุดได้จากเครื่องผู้ใช้",
+        "balanceBefore": 3367,
+        "balanceAfter": 3368
+      },
+      {
+        "id": 1763212371196,
+        "date": "2025-11-15T13:12:51.196Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขุดได้จากเครื่องผู้ใช้",
+        "balanceBefore": 3368,
+        "balanceAfter": 3369
+      },
+      {
+        "id": 1763212372259,
+        "date": "2025-11-15T13:12:52.259Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขุดได้จากเครื่องผู้ใช้",
+        "balanceBefore": 3369,
+        "balanceAfter": 3370
+      },
+      {
+        "id": 1763212373316,
+        "date": "2025-11-15T13:12:53.316Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขุดได้จากเครื่องผู้ใช้",
+        "balanceBefore": 3370,
+        "balanceAfter": 3371
+      },
+      {
+        "id": 1763212374376,
+        "date": "2025-11-15T13:12:54.376Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขุดได้จากเครื่องผู้ใช้",
+        "balanceBefore": 3371,
+        "balanceAfter": 3372
+      },
+      {
+        "id": 1763212375428,
+        "date": "2025-11-15T13:12:55.428Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขุดได้จากเครื่องผู้ใช้",
+        "balanceBefore": 3372,
+        "balanceAfter": 3373
+      },
+      {
+        "id": 1763212376484,
+        "date": "2025-11-15T13:12:56.484Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขุดได้จากเครื่องผู้ใช้",
+        "balanceBefore": 3373,
+        "balanceAfter": 3374
+      },
+      {
+        "id": 1763212377548,
+        "date": "2025-11-15T13:12:57.548Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขุดได้จากเครื่องผู้ใช้",
+        "balanceBefore": 3374,
+        "balanceAfter": 3375
+      },
+      {
+        "id": 1763212378608,
+        "date": "2025-11-15T13:12:58.608Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขุดได้จากเครื่องผู้ใช้",
+        "balanceBefore": 3375,
+        "balanceAfter": 3376
+      },
+      {
+        "id": 1763212379659,
+        "date": "2025-11-15T13:12:59.659Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขุดได้จากเครื่องผู้ใช้",
+        "balanceBefore": 3376,
+        "balanceAfter": 3377
+      },
+      {
+        "id": 1763212380718,
+        "date": "2025-11-15T13:13:00.718Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขุดได้จากเครื่องผู้ใช้",
+        "balanceBefore": 3377,
+        "balanceAfter": 3378
+      },
+      {
+        "id": 1763212381763,
+        "date": "2025-11-15T13:13:01.763Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขุดได้จากเครื่องผู้ใช้",
+        "balanceBefore": 3378,
+        "balanceAfter": 3379
+      },
+      {
+        "id": 1763212382814,
+        "date": "2025-11-15T13:13:02.814Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขุดได้จากเครื่องผู้ใช้",
+        "balanceBefore": 3379,
+        "balanceAfter": 3380
+      },
+      {
+        "id": 1763212383871,
+        "date": "2025-11-15T13:13:03.871Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขุดได้จากเครื่องผู้ใช้",
+        "balanceBefore": 3380,
+        "balanceAfter": 3381
+      },
+      {
+        "id": 1763212384930,
+        "date": "2025-11-15T13:13:04.930Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขุดได้จากเครื่องผู้ใช้",
+        "balanceBefore": 3381,
+        "balanceAfter": 3382
+      },
+      {
+        "id": 1763212385982,
+        "date": "2025-11-15T13:13:05.982Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขุดได้จากเครื่องผู้ใช้",
+        "balanceBefore": 3382,
+        "balanceAfter": 3383
+      },
+      {
+        "id": 1763212387036,
+        "date": "2025-11-15T13:13:07.036Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขุดได้จากเครื่องผู้ใช้",
+        "balanceBefore": 3383,
+        "balanceAfter": 3384
+      },
+      {
+        "id": 1763212388087,
+        "date": "2025-11-15T13:13:08.087Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขุดได้จากเครื่องผู้ใช้",
+        "balanceBefore": 3384,
+        "balanceAfter": 3385
+      },
+      {
+        "id": 1763212389140,
+        "date": "2025-11-15T13:13:09.140Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขุดได้จากเครื่องผู้ใช้",
+        "balanceBefore": 3385,
+        "balanceAfter": 3386
+      },
+      {
+        "id": 1763212390196,
+        "date": "2025-11-15T13:13:10.196Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขุดได้จากเครื่องผู้ใช้",
+        "balanceBefore": 3386,
+        "balanceAfter": 3387
+      },
+      {
+        "id": 1763212391245,
+        "date": "2025-11-15T13:13:11.245Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขุดได้จากเครื่องผู้ใช้",
+        "balanceBefore": 3387,
+        "balanceAfter": 3388
+      },
+      {
+        "id": 1763212392306,
+        "date": "2025-11-15T13:13:12.306Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขุดได้จากเครื่องผู้ใช้",
+        "balanceBefore": 3388,
+        "balanceAfter": 3389
+      },
+      {
+        "id": 1763212393355,
+        "date": "2025-11-15T13:13:13.355Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขุดได้จากเครื่องผู้ใช้",
+        "balanceBefore": 3389,
+        "balanceAfter": 3390
+      },
+      {
+        "id": 1763212394407,
+        "date": "2025-11-15T13:13:14.407Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขุดได้จากเครื่องผู้ใช้",
+        "balanceBefore": 3390,
+        "balanceAfter": 3391
+      },
+      {
+        "id": 1763212395472,
+        "date": "2025-11-15T13:13:15.472Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขุดได้จากเครื่องผู้ใช้",
+        "balanceBefore": 3391,
+        "balanceAfter": 3392
+      },
+      {
+        "id": 1763212396523,
+        "date": "2025-11-15T13:13:16.523Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขุดได้จากเครื่องผู้ใช้",
+        "balanceBefore": 3392,
+        "balanceAfter": 3393
+      },
+      {
+        "id": 1763212397575,
+        "date": "2025-11-15T13:13:17.575Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขุดได้จากเครื่องผู้ใช้",
+        "balanceBefore": 3393,
+        "balanceAfter": 3394
+      },
+      {
+        "id": 1763212398634,
+        "date": "2025-11-15T13:13:18.634Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขุดได้จากเครื่องผู้ใช้",
+        "balanceBefore": 3394,
+        "balanceAfter": 3395
+      },
+      {
+        "id": 1763212399694,
+        "date": "2025-11-15T13:13:19.694Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขุดได้จากเครื่องผู้ใช้",
+        "balanceBefore": 3395,
+        "balanceAfter": 3396
+      },
+      {
+        "id": 1763212400761,
+        "date": "2025-11-15T13:13:20.761Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขุดได้จากเครื่องผู้ใช้",
+        "balanceBefore": 3396,
+        "balanceAfter": 3397
+      },
+      {
+        "id": 1763212401823,
+        "date": "2025-11-15T13:13:21.823Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขุดได้จากเครื่องผู้ใช้",
+        "balanceBefore": 3397,
+        "balanceAfter": 3398
+      },
+      {
+        "id": 1763212402874,
+        "date": "2025-11-15T13:13:22.874Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขุดได้จากเครื่องผู้ใช้",
+        "balanceBefore": 3398,
+        "balanceAfter": 3399
+      },
+      {
+        "id": 1763212403929,
+        "date": "2025-11-15T13:13:23.929Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขุดได้จากเครื่องผู้ใช้",
+        "balanceBefore": 3399,
+        "balanceAfter": 3400
+      },
+      {
+        "id": 1763212404983,
+        "date": "2025-11-15T13:13:24.983Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขุดได้จากเครื่องผู้ใช้",
+        "balanceBefore": 3400,
+        "balanceAfter": 3401
+      },
+      {
+        "id": 1763212406036,
+        "date": "2025-11-15T13:13:26.036Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขุดได้จากเครื่องผู้ใช้",
+        "balanceBefore": 3401,
+        "balanceAfter": 3402
+      },
+      {
+        "id": 1763212407094,
+        "date": "2025-11-15T13:13:27.094Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขุดได้จากเครื่องผู้ใช้",
+        "balanceBefore": 3402,
+        "balanceAfter": 3403
+      },
+      {
+        "id": 1763212408147,
+        "date": "2025-11-15T13:13:28.147Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขุดได้จากเครื่องผู้ใช้",
+        "balanceBefore": 3403,
+        "balanceAfter": 3404
+      },
+      {
+        "id": 1763212409200,
+        "date": "2025-11-15T13:13:29.200Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขุดได้จากเครื่องผู้ใช้",
+        "balanceBefore": 3404,
+        "balanceAfter": 3405
+      },
+      {
+        "id": 1763212410264,
+        "date": "2025-11-15T13:13:30.264Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขุดได้จากเครื่องผู้ใช้",
+        "balanceBefore": 3405,
+        "balanceAfter": 3406
+      },
+      {
+        "id": 1763212411316,
+        "date": "2025-11-15T13:13:31.316Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขุดได้จากเครื่องผู้ใช้",
+        "balanceBefore": 3406,
+        "balanceAfter": 3407
+      },
+      {
+        "id": 1763212412365,
+        "date": "2025-11-15T13:13:32.365Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขุดได้จากเครื่องผู้ใช้",
+        "balanceBefore": 3407,
+        "balanceAfter": 3408
+      },
+      {
+        "id": 1763212413422,
+        "date": "2025-11-15T13:13:33.422Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขุดได้จากเครื่องผู้ใช้",
+        "balanceBefore": 3408,
+        "balanceAfter": 3409
+      },
+      {
+        "id": 1763212414478,
+        "date": "2025-11-15T13:13:34.478Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขุดได้จากเครื่องผู้ใช้",
+        "balanceBefore": 3409,
+        "balanceAfter": 3410
+      },
+      {
+        "id": 1763212415556,
+        "date": "2025-11-15T13:13:35.556Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขุดได้จากเครื่องผู้ใช้",
+        "balanceBefore": 3410,
+        "balanceAfter": 3411
+      },
+      {
+        "id": 1763212416622,
+        "date": "2025-11-15T13:13:36.622Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขุดได้จากเครื่องผู้ใช้",
+        "balanceBefore": 3411,
+        "balanceAfter": 3412
+      },
+      {
+        "id": 1763212417808,
+        "date": "2025-11-15T13:13:37.808Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขุดได้จากเครื่องผู้ใช้",
+        "balanceBefore": 3412,
+        "balanceAfter": 3413
+      },
+      {
+        "id": 1763212418894,
+        "date": "2025-11-15T13:13:38.894Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขุดได้จากเครื่องผู้ใช้",
+        "balanceBefore": 3413,
+        "balanceAfter": 3414
+      },
+      {
+        "id": 1763212419967,
+        "date": "2025-11-15T13:13:39.967Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขุดได้จากเครื่องผู้ใช้",
+        "balanceBefore": 3414,
+        "balanceAfter": 3415
+      },
+      {
+        "id": 1763212421020,
+        "date": "2025-11-15T13:13:41.020Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขุดได้จากเครื่องผู้ใช้",
+        "balanceBefore": 3415,
+        "balanceAfter": 3416
+      }
+    ],
+    "animal": {
+      "level": 2,
+      "xp": 33,
+      "pens": [
+        {
+          "animal": "owl",
+          "raisedAt": 1762659202629,
+          "growTime": 1762659442629,
+          "notified": false,
+          "sick": false
+        },
+        {
+          "animal": "owl",
+          "raisedAt": 1762659202629,
+          "growTime": 1762659442629,
+          "notified": false,
+          "sick": false
+        },
+        {
+          "animal": "owl",
+          "raisedAt": 1762659202629,
+          "growTime": 1762659442629,
+          "notified": false,
+          "sick": false
+        },
+        {
+          "animal": "owl",
+          "raisedAt": 1762659202629,
+          "growTime": 1762659442629,
+          "notified": false,
+          "sick": false
+        }
+      ],
+      "inventory": {},
+      "season": "summer",
+      "seasonChangedAt": 1762659029364,
+      "totalRaised": 3,
+      "totalSold": 225,
+      "notifications": true,
+      "lastEventCheck": 1762659174626,
+      "dailyClaimed": false,
+      "friends": []
+    },
+    "stealCooldown": 1762708082443,
+    "lastSteal": 1762690082443,
+    "shieldExpiry": 1762981196456,
+    "gamePassword": "E4BD7F88",
+    "gamePasswordExpiry": 1763214107042,
+    "quests": [
+      {
+        "id": "harvest_5",
+        "name": "เก็บเกี่ยว 5 ครั้ง",
+        "progress": 0,
+        "target": 5,
+        "reward": 15,
+        "type": "harvest",
+        "claimed": false
+      },
+      {
+        "id": "plant_10",
+        "name": "ปลูกผัก 10 ครั้ง",
+        "progress": 0,
+        "target": 10,
+        "reward": 20,
+        "type": "plant",
+        "claimed": false
+      },
+      {
+        "id": "water_8",
+        "name": "รดน้ำ 8 ครั้ง",
+        "progress": 0,
+        "target": 8,
+        "reward": 12,
+        "type": "water",
+        "claimed": false
+      },
+      {
+        "id": "earn_100",
+        "name": "หาเครดิต 100",
+        "progress": 0,
+        "target": 100,
+        "reward": 30,
+        "type": "earn",
+        "claimed": false
+      }
+    ],
+    "weather": {
+      "type": "windy",
+      "icon": "💨",
+      "growthBonus": 0.8
+    },
+    "farmState": {
+      "plots": [
+        {
+          "state": "empty",
+          "vegetable": null,
+          "plantTime": null,
+          "waterCount": 0
+        },
+        {
+          "state": "empty",
+          "vegetable": null,
+          "plantTime": null,
+          "waterCount": 0
+        },
+        {
+          "state": "empty",
+          "vegetable": null,
+          "plantTime": null,
+          "waterCount": 0
+        },
+        {
+          "state": "empty",
+          "vegetable": null,
+          "plantTime": null,
+          "waterCount": 0
+        },
+        {
+          "state": "empty",
+          "vegetable": null,
+          "plantTime": null,
+          "waterCount": 0
+        },
+        {
+          "state": "empty",
+          "vegetable": null,
+          "plantTime": null,
+          "waterCount": 0
+        },
+        {
+          "state": "empty",
+          "vegetable": null,
+          "plantTime": null,
+          "waterCount": 0
+        },
+        {
+          "state": "planted",
+          "vegetable": {
+            "emoji": "🍅",
+            "name": "tomato",
+            "displayName": "มะเขือเทศ",
+            "value": 6,
+            "cost": 8,
+            "growTime": 50000,
+            "description": "ราคาสูงสุด กำไรเยี่ยม"
+          },
+          "plantTime": 1762982389628,
+          "waterCount": 1
+        },
+        {
+          "state": "empty",
+          "vegetable": null,
+          "plantTime": null,
+          "waterCount": 0
+        },
+        {
+          "state": "empty",
+          "vegetable": null,
+          "plantTime": null,
+          "waterCount": 0
+        },
+        {
+          "state": "empty",
+          "vegetable": null,
+          "plantTime": null,
+          "waterCount": 0
+        },
+        {
+          "state": "empty",
+          "vegetable": null,
+          "plantTime": null,
+          "waterCount": 0
+        },
+        {
+          "state": "empty",
+          "vegetable": null,
+          "plantTime": null,
+          "waterCount": 0
+        },
+        {
+          "state": "empty",
+          "vegetable": null,
+          "plantTime": null,
+          "waterCount": 0
+        },
+        {
+          "state": "empty",
+          "vegetable": null,
+          "plantTime": null,
+          "waterCount": 0
+        },
+        {
+          "state": "empty",
+          "vegetable": null,
+          "plantTime": null,
+          "waterCount": 0
+        }
+      ],
+      "inventory": {
+        "carrot": 0,
+        "corn": 0,
+        "potato": 0,
+        "tomato": 1
+      },
+      "harvestCount": 41,
+      "lastProfit": 60
+    },
+    "xp": 308,
+    "market": {
+      "carrot": {
+        "buy": 3,
+        "sell": 2
+      },
+      "corn": {
+        "buy": 7,
+        "sell": 5
+      },
+      "potato": {
+        "buy": 5,
+        "sell": 4
+      },
+      "tomato": {
+        "buy": 8,
+        "sell": 6
+      },
+      "cucumber": {
+        "buy": 3,
+        "sell": 2
+      },
+      "lettuce": {
+        "buy": 2,
+        "sell": 1
+      },
+      "garlic": {
+        "buy": 9,
+        "sell": 7
+      },
+      "onion": {
+        "buy": 5,
+        "sell": 3
+      },
+      "strawberry": {
+        "buy": 10,
+        "sell": 8
+      },
+      "grape": {
+        "buy": 9,
+        "sell": 8
+      },
+      "watermelon": {
+        "buy": 14,
+        "sell": 11
+      },
+      "pumpkin": {
+        "buy": 10,
+        "sell": 8
+      }
+    },
+    "hashRate": 1,
+    "minedFromMachine": 1953
+  },
+  "user_607085194": {
+    "credits": 11,
+    "lastRequest": 1762431738959,
+    "lastFreeClaim": 1762431648230
+  },
+  "user_7534173943": {
+    "credits": 0,
+    "lastRequest": 0,
+    "lastFreeClaim": 1762529989815,
+    "animal": {
+      "level": 1,
+      "xp": 0,
+      "pens": [
+        {
+          "animal": "fish",
+          "raisedAt": 1762530206710,
+          "growTime": 1762530266710,
+          "notified": false
+        }
+      ],
+      "inventory": {},
+      "season": "fall",
+      "seasonChangedAt": 1762530109310,
+      "totalRaised": 0,
+      "totalSold": 0,
+      "notifications": []
+    }
+  },
+  "user_7972044547": {
+    "credits": 984,
+    "lastRequest": 1762313674615
+  },
+  "user_7541200564": {
+    "credits": 19,
+    "lastRequest": 1762342942188
+  },
+  "user_870430290": {
+    "credits": 1000,
+    "lastRequest": 0,
+    "waitingForBet": false,
+    "pendingBet": null
+  },
+  "user_1406034840": {
+    "credits": 30,
+    "lastRequest": 0,
+    "lastFreeClaim": 1762420618064
+  },
+  "user_7458195960": {
+    "credits": 1000,
+    "lastRequest": 0,
+    "waitingForBet": false,
+    "pendingBet": null
+  },
+  "user_7260224601": {
+    "credits": 15,
+    "lastRequest": 0
+  },
+  "user_1184906885": {
+    "credits": 0,
+    "lastRequest": 1762385766211,
+    "farm": {
+      "planted": null,
+      "plantTime": 0
+    },
+    "waitingForBet": false
+  },
+  "user_8115420465": {
+    "credits": 104,
+    "lastRequest": 1762581643344,
+    "lastFreeClaim": 1763185067316,
+    "farm": {
+      "planted": null,
+      "plantTime": 0,
+      "level": 1,
+      "xp": 0,
+      "totalHarvest": 0,
+      "totalSold": 0,
+      "plots": [],
+      "maxPlots": 2,
+      "inventory": {}
+    },
+    "mine": {
+      "currentMiner": "basic",
+      "upgrades": {
+        "speed": 1,
+        "efficiency": 1,
+        "durability": 1
+      },
+      "marketplace": {},
+      "btc": 0,
+      "mining": null,
+      "lastActive": 1762523688677,
+      "totalMined": 0,
+      "totalSold": 0,
+      "events": []
+    },
+    "space": {
+      "level": 1,
+      "xp": 0,
+      "currentShip": "basic",
+      "fuel": 50,
+      "missions": [],
+      "totalExplored": 0,
+      "totalBattles": 0
+    },
+    "equipment": {},
+    "transactions": [
+      {
+        "id": 1763200583718,
+        "date": "2025-11-15T09:56:23.718Z",
+        "amount": 27,
+        "type": "earn",
+        "description": "Arxx ถูกจับขณะปล้น - ได้รับค่าปรับ",
+        "balanceBefore": 77,
+        "balanceAfter": 104
+      }
+    ]
+  },
+  "user_6992531368": {
+    "credits": 11,
+    "lastRequest": 1762412691480,
+    "lastFreeClaim": 1762412653196
+  },
+  "user_6287806218": {
+    "credits": 74,
+    "lastRequest": 0
+  },
+  "user_6986005966": {
+    "credits": 74,
+    "lastRequest": 0
+  },
+  "user_1898293704": {
+    "credits": 74,
+    "lastRequest": 0
+  },
+  "user_7076792330": {
+    "credits": 74,
+    "lastRequest": 0
+  },
+  "user_8114646575": {
+    "credits": 0,
+    "lastRequest": 1762397133832,
+    "waitingForBet": false,
+    "lastFreeClaim": 1763211867685,
+    "farm": {
+      "planted": null,
+      "plantTime": 0,
+      "weather": {
+        "current": "sunny",
+        "lastUpdate": 1762474105631
+      },
+      "items": {},
+      "level": 2,
+      "exp": 0,
+      "plots": [
+        {
+          "planted": null,
+          "plantTime": 0
+        }
+      ],
+      "pets": {
+        "owned": null,
+        "lastFeed": 0
+      },
+      "season": "summer",
+      "seasonChangedAt": 1762525113627,
+      "xp": 10,
+      "totalHarvest": 2,
+      "totalSold": 0,
+      "inventory": {
+        "carrot": {
+          "amount": 2,
+          "harvestedAt": 1762577382375
+        }
+      },
+      "maxPlots": 2
+    },
+    "quests": {
+      "daily": {
+        "progress": 0,
+        "completed": false,
+        "type": "plant3",
+        "reward": 30
+      },
+      "lastQuest": 0
+    },
+    "events": {
+      "lastEvent": 0,
+      "streak": 0
+    },
+    "achievements": [],
+    "stats": {
+      "totalPlanted": 0,
+      "totalHarvested": 0,
+      "totalEarned": 0
+    },
+    "bonuses": {
+      "free_plants": 0
+    },
+    "lastSpin": 0,
+    "inviteStats": {
+      "totalInvites": 0,
+      "inviteLinks": [
+        "https://t.me/+AruxuojA8WU2ZTBl"
+      ]
+    },
+    "equipment": {},
+    "transactions": [
+      {
+        "id": 1762686012205,
+        "date": "2025-11-09T11:00:12.205Z",
+        "amount": -5,
+        "type": "spend",
+        "description": "ถูก ☃︎♡♢♣love ÿøu♦ ขโมยเครดิต",
+        "balanceBefore": 207,
+        "balanceAfter": 202
+      },
+      {
+        "id": 1762690082452,
+        "date": "2025-11-09T12:08:02.452Z",
+        "amount": -80,
+        "type": "spend",
+        "description": "ถูก Djjdj ขโมยเครดิต",
+        "balanceBefore": 202,
+        "balanceAfter": 122
+      },
+      {
+        "id": 1762694912563,
+        "date": "2025-11-09T13:28:32.563Z",
+        "amount": -20,
+        "type": "spend",
+        "description": "ซื้อโล่ป้องกัน 1 อัน",
+        "balanceBefore": 131,
+        "balanceAfter": 111
+      },
+      {
+        "id": 1762748726764,
+        "date": "2025-11-10T04:25:26.764Z",
+        "amount": -20,
+        "type": "spend",
+        "description": "ซื้อโล่ป้องกัน 1 อัน",
+        "balanceBefore": 121,
+        "balanceAfter": 101
+      },
+      {
+        "id": 1762825662709,
+        "date": "2025-11-11T01:47:42.709Z",
+        "amount": -20,
+        "type": "spend",
+        "description": "ซื้อโล่ป้องกัน 1 อัน",
+        "balanceBefore": 121,
+        "balanceAfter": 101
+      }
+    ],
+    "shields": 1,
+    "shieldExpiry": 1762912062706,
+    "animal": {
+      "level": 1,
+      "xp": 0,
+      "pens": [],
+      "inventory": {},
+      "season": "spring",
+      "seasonChangedAt": 1762694937712,
+      "totalRaised": 0,
+      "totalSold": 0,
+      "notifications": true,
+      "lastEventCheck": 1762694937712,
+      "dailyClaimed": false,
+      "friends": []
+    }
+  },
+  "user_5265226965": {
+    "credits": 60,
+    "lastRequest": 1762410447797
+  },
+  "user_7936060341": {
+    "credits": 74,
+    "lastRequest": 0
+  },
+  "user_5802691994": {
+    "credits": 74,
+    "lastRequest": 0
+  },
+  "user_6483060530": {
+    "credits": 104,
+    "lastRequest": 0,
+    "lastFreeClaim": 1762522865760
+  },
+  "user_7391609386": {
+    "credits": 74,
+    "lastRequest": 0
+  },
+  "user_7979301895": {
+    "credits": 104,
+    "lastRequest": 0,
+    "lastFreeClaim": 1763166639134
+  },
+  "user_7579133154": {
+    "credits": 74,
+    "lastRequest": 0
+  },
+  "user_7010641773": {
+    "credits": 0,
+    "lastRequest": 1762389024960,
+    "waitingForBet": false,
+    "lastFreeClaim": 1762389161350
+  },
+  "user_8200502970": {
+    "credits": 70,
+    "lastRequest": 1762412878404,
+    "lastFreeClaim": 1762412673916
+  },
+  "user_7150645699": {
+    "credits": 74,
+    "lastRequest": 0
+  },
+  "user_1927551695": {
+    "credits": 24,
+    "lastRequest": 0,
+    "waitingForBet": false,
+    "lastFreeClaim": 1762391187846,
+    "farm": {
+      "planted": null,
+      "plantTime": 0
+    }
+  },
+  "user_8124044910": {
+    "credits": 94,
+    "lastRequest": 0,
+    "lastFreeClaim": 1762957163921,
+    "shields": 1,
+    "shieldExpiry": 1762825178608,
+    "transactions": [
+      {
+        "id": 1762738778611,
+        "date": "2025-11-10T01:39:38.611Z",
+        "amount": -20,
+        "type": "spend",
+        "description": "ซื้อโล่ป้องกัน 1 อัน",
+        "balanceBefore": 104,
+        "balanceAfter": 84
+      }
+    ]
+  },
+  "user_7116565936": {
+    "credits": 6,
+    "lastRequest": 1762912294585,
+    "lastFreeClaim": 1763212848172,
+    "farm": {
+      "planted": null,
+      "plantTime": 0,
+      "plots": [
+        {
+          "planted": null,
+          "plantTime": 0
+        }
+      ],
+      "pets": {
+        "owned": null,
+        "lastFeed": 0
+      }
+    },
+    "quests": {
+      "daily": {
+        "progress": 0,
+        "completed": false,
+        "type": "plant3"
+      },
+      "lastQuest": 0
+    },
+    "bonuses": {
+      "free_plants": 0
+    },
+    "lastSpin": 0,
+    "events": {
+      "lastEvent": 0
+    },
+    "transactions": [
+      {
+        "id": 1762914323857,
+        "date": "2025-11-12T02:25:23.857Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 23,
+        "balanceAfter": 24
+      },
+      {
+        "id": 1762914355866,
+        "date": "2025-11-12T02:25:55.866Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 24,
+        "balanceAfter": 25
+      },
+      {
+        "id": 1762914365156,
+        "date": "2025-11-12T02:26:05.156Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 25,
+        "balanceAfter": 26
+      },
+      {
+        "id": 1762914365205,
+        "date": "2025-11-12T02:26:05.205Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 26,
+        "balanceAfter": 27
+      },
+      {
+        "id": 1762914365217,
+        "date": "2025-11-12T02:26:05.217Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 27,
+        "balanceAfter": 28
+      },
+      {
+        "id": 1762914378658,
+        "date": "2025-11-12T02:26:18.658Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 28,
+        "balanceAfter": 29
+      },
+      {
+        "id": 1762914378808,
+        "date": "2025-11-12T02:26:18.808Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 29,
+        "balanceAfter": 30
+      },
+      {
+        "id": 1762914389056,
+        "date": "2025-11-12T02:26:29.056Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 30,
+        "balanceAfter": 31
+      },
+      {
+        "id": 1762914389119,
+        "date": "2025-11-12T02:26:29.119Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 31,
+        "balanceAfter": 32
+      },
+      {
+        "id": 1762914400244,
+        "date": "2025-11-12T02:26:40.244Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 32,
+        "balanceAfter": 33
+      },
+      {
+        "id": 1762914400306,
+        "date": "2025-11-12T02:26:40.306Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 33,
+        "balanceAfter": 34
+      },
+      {
+        "id": 1762914400313,
+        "date": "2025-11-12T02:26:40.313Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 34,
+        "balanceAfter": 35
+      },
+      {
+        "id": 1762914400320,
+        "date": "2025-11-12T02:26:40.320Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 35,
+        "balanceAfter": 36
+      },
+      {
+        "id": 1762914430679,
+        "date": "2025-11-12T02:27:10.679Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 36,
+        "balanceAfter": 37
+      },
+      {
+        "id": 1762914430979,
+        "date": "2025-11-12T02:27:10.979Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 37,
+        "balanceAfter": 38
+      },
+      {
+        "id": 1762914430989,
+        "date": "2025-11-12T02:27:10.989Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 38,
+        "balanceAfter": 39
+      },
+      {
+        "id": 1762914451481,
+        "date": "2025-11-12T02:27:31.481Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 39,
+        "balanceAfter": 40
+      },
+      {
+        "id": 1762914455562,
+        "date": "2025-11-12T02:27:35.562Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 40,
+        "balanceAfter": 41
+      },
+      {
+        "id": 1762914465891,
+        "date": "2025-11-12T02:27:45.891Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 41,
+        "balanceAfter": 42
+      },
+      {
+        "id": 1762914470146,
+        "date": "2025-11-12T02:27:50.146Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 42,
+        "balanceAfter": 43
+      },
+      {
+        "id": 1762914474716,
+        "date": "2025-11-12T02:27:54.716Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 43,
+        "balanceAfter": 44
+      },
+      {
+        "id": 1762914478809,
+        "date": "2025-11-12T02:27:58.809Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 44,
+        "balanceAfter": 45
+      },
+      {
+        "id": 1762914485049,
+        "date": "2025-11-12T02:28:05.049Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 45,
+        "balanceAfter": 46
+      },
+      {
+        "id": 1762914497398,
+        "date": "2025-11-12T02:28:17.398Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 46,
+        "balanceAfter": 47
+      },
+      {
+        "id": 1762914497487,
+        "date": "2025-11-12T02:28:17.487Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 47,
+        "balanceAfter": 48
+      },
+      {
+        "id": 1762914513663,
+        "date": "2025-11-12T02:28:33.663Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 48,
+        "balanceAfter": 49
+      },
+      {
+        "id": 1762914521536,
+        "date": "2025-11-12T02:28:41.536Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 49,
+        "balanceAfter": 50
+      },
+      {
+        "id": 1762914531126,
+        "date": "2025-11-12T02:28:51.126Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 50,
+        "balanceAfter": 51
+      },
+      {
+        "id": 1762914536016,
+        "date": "2025-11-12T02:28:56.016Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 51,
+        "balanceAfter": 52
+      },
+      {
+        "id": 1762914551903,
+        "date": "2025-11-12T02:29:11.903Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 52,
+        "balanceAfter": 53
+      },
+      {
+        "id": 1762914551910,
+        "date": "2025-11-12T02:29:11.910Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 53,
+        "balanceAfter": 54
+      },
+      {
+        "id": 1762914551916,
+        "date": "2025-11-12T02:29:11.916Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 54,
+        "balanceAfter": 55
+      },
+      {
+        "id": 1762914568623,
+        "date": "2025-11-12T02:29:28.623Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 55,
+        "balanceAfter": 56
+      },
+      {
+        "id": 1762914568756,
+        "date": "2025-11-12T02:29:28.756Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 56,
+        "balanceAfter": 57
+      },
+      {
+        "id": 1762914585038,
+        "date": "2025-11-12T02:29:45.038Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 57,
+        "balanceAfter": 58
+      },
+      {
+        "id": 1762914595383,
+        "date": "2025-11-12T02:29:55.383Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 58,
+        "balanceAfter": 59
+      },
+      {
+        "id": 1762914595518,
+        "date": "2025-11-12T02:29:55.518Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 59,
+        "balanceAfter": 60
+      },
+      {
+        "id": 1762914616065,
+        "date": "2025-11-12T02:30:16.065Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 60,
+        "balanceAfter": 61
+      },
+      {
+        "id": 1762914616152,
+        "date": "2025-11-12T02:30:16.152Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 61,
+        "balanceAfter": 62
+      },
+      {
+        "id": 1762914633190,
+        "date": "2025-11-12T02:30:33.190Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 62,
+        "balanceAfter": 63
+      },
+      {
+        "id": 1762914633269,
+        "date": "2025-11-12T02:30:33.269Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 63,
+        "balanceAfter": 64
+      },
+      {
+        "id": 1762914708440,
+        "date": "2025-11-12T02:31:48.440Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 64,
+        "balanceAfter": 65
+      },
+      {
+        "id": 1762914709064,
+        "date": "2025-11-12T02:31:49.064Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 65,
+        "balanceAfter": 66
+      },
+      {
+        "id": 1762914709148,
+        "date": "2025-11-12T02:31:49.148Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 66,
+        "balanceAfter": 67
+      },
+      {
+        "id": 1762914722743,
+        "date": "2025-11-12T02:32:02.743Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 67,
+        "balanceAfter": 68
+      },
+      {
+        "id": 1762914734239,
+        "date": "2025-11-12T02:32:14.239Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 68,
+        "balanceAfter": 69
+      },
+      {
+        "id": 1762914734360,
+        "date": "2025-11-12T02:32:14.360Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 69,
+        "balanceAfter": 70
+      },
+      {
+        "id": 1762914748890,
+        "date": "2025-11-12T02:32:28.890Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 70,
+        "balanceAfter": 71
+      },
+      {
+        "id": 1762914748970,
+        "date": "2025-11-12T02:32:28.970Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 71,
+        "balanceAfter": 72
+      },
+      {
+        "id": 1762942901302,
+        "date": "2025-11-12T10:21:41.302Z",
+        "amount": -5,
+        "type": "spend",
+        "description": "ถูก ดนัย ขโมยเครดิต",
+        "balanceBefore": 12,
+        "balanceAfter": 7
+      }
+    ],
+    "shields": 0,
+    "shieldExpiry": 1762996530483,
+    "gamePassword": "201E663E",
+    "gamePasswordExpiry": 1762915975552
+  },
+  "user_7843869811": {
+    "credits": 0,
+    "lastRequest": 0,
+    "waitingForBet": false,
+    "lastFreeClaim": 1762431180360
+  },
+  "user_8016010893": {
+    "lastRequest": 0,
+    "waitingForBet": false,
+    "lastFreeClaim": 1763115257081,
+    "farm": {
+      "planted": null,
+      "plantTime": 0
+    },
+    "quests": {
+      "daily": {
+        "progress": 0,
+        "completed": false,
+        "type": "plant3"
+      },
+      "lastQuest": 0
+    },
+    "bonuses": {
+      "free_plants": 0
+    },
+    "lastSpin": 0,
+    "events": {
+      "lastEvent": 0
+    },
+    "cash": 10,
+    "mine": {
+      "currentMiner": "basic",
+      "upgrades": {
+        "speed": 1,
+        "efficiency": 1,
+        "durability": 1
+      },
+      "marketplace": {},
+      "btc": 0,
+      "lastActive": 1762677065532,
+      "totalMined": 0,
+      "totalSold": 0,
+      "events": [],
+      "purchasedMiners": [
+        "basic"
+      ],
+      "overheatedUntil": 0,
+      "lastMiningStart": 1762677065532,
+      "miningEndTime": 1762678865532,
+      "miningExpectedBTC": 0.1
+    },
+    "credits": 41,
+    "gamePassword": "189DF28C",
+    "gamePasswordExpiry": 1762915820543,
+    "transactions": [
+      {
+        "id": 1762904320160,
+        "date": "2025-11-11T23:38:40.160Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 327,
+        "balanceAfter": 328
+      },
+      {
+        "id": 1762904323998,
+        "date": "2025-11-11T23:38:43.998Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 328,
+        "balanceAfter": 329
+      },
+      {
+        "id": 1762904329373,
+        "date": "2025-11-11T23:38:49.373Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 329,
+        "balanceAfter": 330
+      },
+      {
+        "id": 1762906681090,
+        "date": "2025-11-12T00:18:01.090Z",
+        "amount": 61,
+        "type": "earn",
+        "description": "ขโมยเครดิตจาก Teeraphatshop",
+        "balanceBefore": 330,
+        "balanceAfter": 391
+      },
+      {
+        "id": 1762906693783,
+        "date": "2025-11-12T00:18:13.783Z",
+        "amount": -20,
+        "type": "spend",
+        "description": "ซื้อโล่ป้องกัน 1 อัน",
+        "balanceBefore": 391,
+        "balanceAfter": 371
+      },
+      {
+        "id": 1762914100012,
+        "date": "2025-11-12T02:21:40.012Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 381,
+        "balanceAfter": 382
+      },
+      {
+        "id": 1762914106003,
+        "date": "2025-11-12T02:21:46.003Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 382,
+        "balanceAfter": 383
+      },
+      {
+        "id": 1762914106064,
+        "date": "2025-11-12T02:21:46.064Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 383,
+        "balanceAfter": 384
+      },
+      {
+        "id": 1762914114687,
+        "date": "2025-11-12T02:21:54.687Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 384,
+        "balanceAfter": 385
+      },
+      {
+        "id": 1762914117357,
+        "date": "2025-11-12T02:21:57.357Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 385,
+        "balanceAfter": 386
+      },
+      {
+        "id": 1762914117437,
+        "date": "2025-11-12T02:21:57.437Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 386,
+        "balanceAfter": 387
+      },
+      {
+        "id": 1762914153578,
+        "date": "2025-11-12T02:22:33.578Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 387,
+        "balanceAfter": 388
+      },
+      {
+        "id": 1762914153668,
+        "date": "2025-11-12T02:22:33.668Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 388,
+        "balanceAfter": 389
+      },
+      {
+        "id": 1762914162148,
+        "date": "2025-11-12T02:22:42.148Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 389,
+        "balanceAfter": 390
+      },
+      {
+        "id": 1762914166043,
+        "date": "2025-11-12T02:22:46.043Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 390,
+        "balanceAfter": 391
+      },
+      {
+        "id": 1762914170932,
+        "date": "2025-11-12T02:22:50.932Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 391,
+        "balanceAfter": 392
+      },
+      {
+        "id": 1762914174932,
+        "date": "2025-11-12T02:22:54.932Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 392,
+        "balanceAfter": 393
+      },
+      {
+        "id": 1762914180132,
+        "date": "2025-11-12T02:23:00.132Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 393,
+        "balanceAfter": 394
+      },
+      {
+        "id": 1762914180182,
+        "date": "2025-11-12T02:23:00.182Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 394,
+        "balanceAfter": 395
+      },
+      {
+        "id": 1762914189174,
+        "date": "2025-11-12T02:23:09.174Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 395,
+        "balanceAfter": 396
+      },
+      {
+        "id": 1762914189229,
+        "date": "2025-11-12T02:23:09.229Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 396,
+        "balanceAfter": 397
+      },
+      {
+        "id": 1762914197149,
+        "date": "2025-11-12T02:23:17.149Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 397,
+        "balanceAfter": 398
+      },
+      {
+        "id": 1762914197214,
+        "date": "2025-11-12T02:23:17.214Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 398,
+        "balanceAfter": 399
+      },
+      {
+        "id": 1762914206068,
+        "date": "2025-11-12T02:23:26.068Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 399,
+        "balanceAfter": 400
+      },
+      {
+        "id": 1762914206156,
+        "date": "2025-11-12T02:23:26.156Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 400,
+        "balanceAfter": 401
+      },
+      {
+        "id": 1762914225858,
+        "date": "2025-11-12T02:23:45.858Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 401,
+        "balanceAfter": 402
+      },
+      {
+        "id": 1762914225933,
+        "date": "2025-11-12T02:23:45.933Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 402,
+        "balanceAfter": 403
+      },
+      {
+        "id": 1762914232338,
+        "date": "2025-11-12T02:23:52.338Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 403,
+        "balanceAfter": 404
+      },
+      {
+        "id": 1762914237197,
+        "date": "2025-11-12T02:23:57.197Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 404,
+        "balanceAfter": 405
+      },
+      {
+        "id": 1762914237282,
+        "date": "2025-11-12T02:23:57.282Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 405,
+        "balanceAfter": 406
+      },
+      {
+        "id": 1762914244533,
+        "date": "2025-11-12T02:24:04.533Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 406,
+        "balanceAfter": 407
+      },
+      {
+        "id": 1762914249108,
+        "date": "2025-11-12T02:24:09.108Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 407,
+        "balanceAfter": 408
+      },
+      {
+        "id": 1762914254412,
+        "date": "2025-11-12T02:24:14.412Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 408,
+        "balanceAfter": 409
+      },
+      {
+        "id": 1762914254513,
+        "date": "2025-11-12T02:24:14.513Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 409,
+        "balanceAfter": 410
+      },
+      {
+        "id": 1762914260653,
+        "date": "2025-11-12T02:24:20.653Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 410,
+        "balanceAfter": 411
+      },
+      {
+        "id": 1762914260713,
+        "date": "2025-11-12T02:24:20.713Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 411,
+        "balanceAfter": 412
+      },
+      {
+        "id": 1762914267974,
+        "date": "2025-11-12T02:24:27.974Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 412,
+        "balanceAfter": 413
+      },
+      {
+        "id": 1762914270413,
+        "date": "2025-11-12T02:24:30.413Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 413,
+        "balanceAfter": 414
+      },
+      {
+        "id": 1762914270539,
+        "date": "2025-11-12T02:24:30.539Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 414,
+        "balanceAfter": 415
+      },
+      {
+        "id": 1762914279138,
+        "date": "2025-11-12T02:24:39.138Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 415,
+        "balanceAfter": 416
+      },
+      {
+        "id": 1762914279239,
+        "date": "2025-11-12T02:24:39.239Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 416,
+        "balanceAfter": 417
+      },
+      {
+        "id": 1762914286403,
+        "date": "2025-11-12T02:24:46.403Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 417,
+        "balanceAfter": 418
+      },
+      {
+        "id": 1762914286498,
+        "date": "2025-11-12T02:24:46.498Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 418,
+        "balanceAfter": 419
+      },
+      {
+        "id": 1762914295657,
+        "date": "2025-11-12T02:24:55.657Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 419,
+        "balanceAfter": 420
+      },
+      {
+        "id": 1762914295737,
+        "date": "2025-11-12T02:24:55.737Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 420,
+        "balanceAfter": 421
+      },
+      {
+        "id": 1762914319343,
+        "date": "2025-11-12T02:25:19.343Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 421,
+        "balanceAfter": 422
+      },
+      {
+        "id": 1762914319412,
+        "date": "2025-11-12T02:25:19.412Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 422,
+        "balanceAfter": 423
+      },
+      {
+        "id": 1762914325723,
+        "date": "2025-11-12T02:25:25.723Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 423,
+        "balanceAfter": 424
+      },
+      {
+        "id": 1762914330203,
+        "date": "2025-11-12T02:25:30.203Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 424,
+        "balanceAfter": 425
+      },
+      {
+        "id": 1763116927628,
+        "date": "2025-11-14T10:42:07.628Z",
+        "amount": -4,
+        "type": "spend",
+        "description": "ถูก Arxx ขโมยเครดิต",
+        "balanceBefore": 45,
+        "balanceAfter": 41
+      }
+    ],
+    "stealCooldown": 1762924681078,
+    "lastSteal": 1762906681078,
+    "shields": 0,
+    "shieldExpiry": 0,
+    "inviteStats": {
+      "totalInvites": 0,
+      "inviteLinks": [
+        "https://t.me/+TQxj_LEnUjdhYjJl"
+      ]
+    }
+  },
+  "user_7886014593": {
+    "credits": 74,
+    "lastRequest": 0
+  },
+  "user_7491991791": {
+    "credits": 14,
+    "lastRequest": 0,
+    "waitingForBet": false,
+    "lastFreeClaim": 1762392542704
+  },
+  "user_7283645258": {
+    "credits": 74,
+    "lastRequest": 0
+  },
+  "user_8297774520": {
+    "credits": 74,
+    "lastRequest": 0
+  },
+  "user_7970371069": {
+    "credits": 74,
+    "lastRequest": 0
+  },
+  "user_8205447778": {
+    "credits": 74,
+    "lastRequest": 0,
+    "waitingForBet": true
+  },
+  "user_6372237202": {
+    "credits": 74,
+    "lastRequest": 0
+  },
+  "user_5729283182": {
+    "credits": 74,
+    "lastRequest": 0
+  },
+  "user_8492803886": {
+    "credits": 74,
+    "lastRequest": 0,
+    "waitingForBet": true,
+    "farm": {
+      "plots": [
+        {
+          "planted": null,
+          "plantTime": 0,
+          "fertilized": false
+        }
+      ],
+      "pets": {
+        "owned": null,
+        "lastFeed": 0,
+        "level": 1
+      },
+      "weather": {
+        "current": "sunny",
+        "lastUpdate": 1762475385134
+      },
+      "items": {},
+      "level": 1,
+      "exp": 0
+    },
+    "quests": {
+      "daily": {
+        "progress": 0,
+        "completed": false,
+        "type": "plant3",
+        "reward": 30
+      },
+      "lastQuest": 0
+    },
+    "events": {
+      "lastEvent": 0,
+      "streak": 0
+    },
+    "achievements": [],
+    "stats": {
+      "totalPlanted": 0,
+      "totalHarvested": 0,
+      "totalEarned": 0
+    }
+  },
+  "user_6211421781": {
+    "credits": 74,
+    "lastRequest": 0
+  },
+  "user_1120505233": {
+    "credits": 84,
+    "lastRequest": 0,
+    "lastFreeClaim": 1762525439001
+  },
+  "user_6770199107": {
+    "credits": 81,
+    "lastRequest": 0,
+    "lastFreeClaim": 1762744529154,
+    "waitingForBet": false,
+    "farm": {
+      "planted": null,
+      "plantTime": 0
+    }
+  },
+  "user_5085338360": {
+    "credits": 0,
+    "lastRequest": 0,
+    "waitingForBet": false
+  },
+  "user_7294448233": {
+    "credits": 143,
+    "lastRequest": 1763218535949,
+    "lastFreeClaim": 1763218432506,
+    "transactions": [
+      {
+        "id": 1762659665358,
+        "date": "2025-11-09T03:41:05.358Z",
+        "amount": 31,
+        "type": "earn",
+        "description": "Djjdj ถูกจับขณะปล้น - ได้รับค่าปรับ",
+        "balanceBefore": 206,
+        "balanceAfter": 237
+      },
+      {
+        "id": 1762850916057,
+        "date": "2025-11-11T08:48:36.057Z",
+        "amount": -18,
+        "type": "spend",
+        "description": "ถูก 气 ขโมยเครดิต",
+        "balanceBefore": 267,
+        "balanceAfter": 249
+      }
+    ]
+  },
+  "user_6270729568": {
+    "credits": 119,
+    "lastRequest": 1762552266728,
+    "lastFreeClaim": 1762405931535,
+    "transactions": [
+      {
+        "id": 1762756144337,
+        "date": "2025-11-10T06:29:04.337Z",
+        "amount": 63,
+        "type": "earn",
+        "description": "Xenzzzzzzzzz!! ถูกจับขณะปล้น - ได้รับค่าปรับ",
+        "balanceBefore": 56,
+        "balanceAfter": 119
+      }
+    ]
+  },
+  "user_8165115472": {
+    "credits": 74,
+    "lastRequest": 0
+  },
+  "user_7347385100": {
+    "lastRequest": 1763210636910,
+    "lastFreeClaim": 1763219611812,
+    "farm": {
+      "planted": null,
+      "plantTime": 0,
+      "level": 3,
+      "xp": 71,
+      "totalHarvest": 13,
+      "totalSold": 4,
+      "season": "spring",
+      "seasonChangedAt": 1762591453101,
+      "plots": [
+        null,
+        null,
+        null,
+        {
+          "vegetable": "cabbage",
+          "plantedAt": 1762525876409,
+          "harvestTime": 1762526086409
+        }
+      ],
+      "inventory": {
+        "pumpkin": {
+          "amount": 1,
+          "harvestedAt": 1762528255917
+        },
+        "broccoli": {
+          "amount": 1,
+          "harvestedAt": 1762528255917
+        },
+        "potato": {
+          "amount": 1,
+          "harvestedAt": 1762528255917
+        },
+        "carrot": {
+          "amount": 3,
+          "harvestedAt": 1762579343900
+        },
+        "cabbage": {
+          "amount": 3,
+          "harvestedAt": 1762579409642
+        }
+      },
+      "maxPlots": 3
+    },
+    "waitingForBet": false,
+    "animal": {
+      "level": 21,
+      "xp": 4101,
+      "pens": [],
+      "inventory": {},
+      "season": "winter",
+      "seasonChangedAt": 1762660219199,
+      "totalRaised": 73,
+      "totalSold": "243566 (โบนัส +6 จากอีเวนต์!) 🎲17013016015011002703201701496 (โบนัส +136 จากอีเวนต์!) 🎲88008800110010000",
+      "lastEventCheck": 1762694022682,
+      "dailyClaimed": false
+    },
+    "equipment": {},
+    "lastMoneyEarn": 1762591453101,
+    "mine": {
+      "currentMiner": "gold",
+      "upgrades": {
+        "speed": 1,
+        "efficiency": 1,
+        "durability": 1
+      },
+      "marketplace": {},
+      "btc": 0,
+      "mining": null,
+      "lastActive": 1762607750037,
+      "totalMined": 1.0056833333333333,
+      "totalSold": 1.0056833333333333,
+      "events": [],
+      "ownedMiners": [],
+      "overheatedUntil": 0,
+      "lastMiningStart": 1762578158348,
+      "miningEndTime": 1762611350037,
+      "miningExpectedBTC": 10,
+      "purchasedMiners": [
+        "gold"
+      ]
+    },
+    "cash": 2481,
+    "credits": 19,
+    "gold": {
+      "currentClaim": null,
+      "ownedClaims": [],
+      "goldOunces": 0,
+      "fuel": 1000,
+      "equipment": {
+        "excavator": 1,
+        "washplant": 1,
+        "durability": 100
+      },
+      "operation": {
+        "endTime": 0,
+        "startTime": 0,
+        "status": "idle"
+      },
+      "stats": {
+        "totalMined": 0,
+        "totalSold": 0,
+        "totalRepairs": 0
+      }
+    },
+    "stealCooldown": 1762712082184,
+    "lastSteal": 1762694082184,
+    "transactions": [
+      {
+        "id": 1763219925117,
+        "date": "2025-11-15T15:18:45.117Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขุดได้จากเครื่องผู้ใช้",
+        "balanceBefore": 548,
+        "balanceAfter": 549
+      },
+      {
+        "id": 1763219926286,
+        "date": "2025-11-15T15:18:46.286Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขุดได้จากเครื่องผู้ใช้",
+        "balanceBefore": 549,
+        "balanceAfter": 550
+      },
+      {
+        "id": 1763219927440,
+        "date": "2025-11-15T15:18:47.440Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขุดได้จากเครื่องผู้ใช้",
+        "balanceBefore": 550,
+        "balanceAfter": 551
+      },
+      {
+        "id": 1763219928657,
+        "date": "2025-11-15T15:18:48.657Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขุดได้จากเครื่องผู้ใช้",
+        "balanceBefore": 551,
+        "balanceAfter": 552
+      },
+      {
+        "id": 1763219929795,
+        "date": "2025-11-15T15:18:49.795Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขุดได้จากเครื่องผู้ใช้",
+        "balanceBefore": 552,
+        "balanceAfter": 553
+      },
+      {
+        "id": 1763219930950,
+        "date": "2025-11-15T15:18:50.950Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขุดได้จากเครื่องผู้ใช้",
+        "balanceBefore": 53,
+        "balanceAfter": 54
+      },
+      {
+        "id": 1763219932087,
+        "date": "2025-11-15T15:18:52.087Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขุดได้จากเครื่องผู้ใช้",
+        "balanceBefore": 54,
+        "balanceAfter": 55
+      },
+      {
+        "id": 1763219933237,
+        "date": "2025-11-15T15:18:53.237Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขุดได้จากเครื่องผู้ใช้",
+        "balanceBefore": 55,
+        "balanceAfter": 56
+      },
+      {
+        "id": 1763219934436,
+        "date": "2025-11-15T15:18:54.436Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขุดได้จากเครื่องผู้ใช้",
+        "balanceBefore": 56,
+        "balanceAfter": 57
+      },
+      {
+        "id": 1763219935587,
+        "date": "2025-11-15T15:18:55.587Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขุดได้จากเครื่องผู้ใช้",
+        "balanceBefore": 57,
+        "balanceAfter": 58
+      },
+      {
+        "id": 1763219936749,
+        "date": "2025-11-15T15:18:56.749Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขุดได้จากเครื่องผู้ใช้",
+        "balanceBefore": 58,
+        "balanceAfter": 59
+      },
+      {
+        "id": 1763219937959,
+        "date": "2025-11-15T15:18:57.959Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขุดได้จากเครื่องผู้ใช้",
+        "balanceBefore": 59,
+        "balanceAfter": 60
+      },
+      {
+        "id": 1763219939116,
+        "date": "2025-11-15T15:18:59.116Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขุดได้จากเครื่องผู้ใช้",
+        "balanceBefore": 60,
+        "balanceAfter": 61
+      },
+      {
+        "id": 1763219940258,
+        "date": "2025-11-15T15:19:00.258Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขุดได้จากเครื่องผู้ใช้",
+        "balanceBefore": 61,
+        "balanceAfter": 62
+      },
+      {
+        "id": 1763219941437,
+        "date": "2025-11-15T15:19:01.437Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขุดได้จากเครื่องผู้ใช้",
+        "balanceBefore": 62,
+        "balanceAfter": 63
+      },
+      {
+        "id": 1763219942579,
+        "date": "2025-11-15T15:19:02.579Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขุดได้จากเครื่องผู้ใช้",
+        "balanceBefore": 63,
+        "balanceAfter": 64
+      },
+      {
+        "id": 1763219943732,
+        "date": "2025-11-15T15:19:03.732Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขุดได้จากเครื่องผู้ใช้",
+        "balanceBefore": 64,
+        "balanceAfter": 65
+      },
+      {
+        "id": 1763219944908,
+        "date": "2025-11-15T15:19:04.908Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขุดได้จากเครื่องผู้ใช้",
+        "balanceBefore": 65,
+        "balanceAfter": 66
+      },
+      {
+        "id": 1763219946051,
+        "date": "2025-11-15T15:19:06.051Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขุดได้จากเครื่องผู้ใช้",
+        "balanceBefore": 66,
+        "balanceAfter": 67
+      },
+      {
+        "id": 1763219947267,
+        "date": "2025-11-15T15:19:07.267Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขุดได้จากเครื่องผู้ใช้",
+        "balanceBefore": 67,
+        "balanceAfter": 68
+      },
+      {
+        "id": 1763219949659,
+        "date": "2025-11-15T15:19:09.659Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขุดได้จากเครื่องผู้ใช้",
+        "balanceBefore": 68,
+        "balanceAfter": 69
+      },
+      {
+        "id": 1763219950947,
+        "date": "2025-11-15T15:19:10.947Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขุดได้จากเครื่องผู้ใช้",
+        "balanceBefore": 69,
+        "balanceAfter": 70
+      },
+      {
+        "id": 1763219952201,
+        "date": "2025-11-15T15:19:12.201Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขุดได้จากเครื่องผู้ใช้",
+        "balanceBefore": 70,
+        "balanceAfter": 71
+      },
+      {
+        "id": 1763219953669,
+        "date": "2025-11-15T15:19:13.669Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขุดได้จากเครื่องผู้ใช้",
+        "balanceBefore": 71,
+        "balanceAfter": 72
+      },
+      {
+        "id": 1763219955061,
+        "date": "2025-11-15T15:19:15.061Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขุดได้จากเครื่องผู้ใช้",
+        "balanceBefore": 72,
+        "balanceAfter": 73
+      },
+      {
+        "id": 1763219956267,
+        "date": "2025-11-15T15:19:16.267Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขุดได้จากเครื่องผู้ใช้",
+        "balanceBefore": 73,
+        "balanceAfter": 74
+      },
+      {
+        "id": 1763219957779,
+        "date": "2025-11-15T15:19:17.779Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขุดได้จากเครื่องผู้ใช้",
+        "balanceBefore": 74,
+        "balanceAfter": 75
+      },
+      {
+        "id": 1763219959355,
+        "date": "2025-11-15T15:19:19.355Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขุดได้จากเครื่องผู้ใช้",
+        "balanceBefore": 75,
+        "balanceAfter": 76
+      },
+      {
+        "id": 1763219960537,
+        "date": "2025-11-15T15:19:20.537Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขุดได้จากเครื่องผู้ใช้",
+        "balanceBefore": 76,
+        "balanceAfter": 77
+      },
+      {
+        "id": 1763219961698,
+        "date": "2025-11-15T15:19:21.698Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขุดได้จากเครื่องผู้ใช้",
+        "balanceBefore": 77,
+        "balanceAfter": 78
+      },
+      {
+        "id": 1763219963114,
+        "date": "2025-11-15T15:19:23.114Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขุดได้จากเครื่องผู้ใช้",
+        "balanceBefore": 78,
+        "balanceAfter": 79
+      },
+      {
+        "id": 1763219964639,
+        "date": "2025-11-15T15:19:24.639Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขุดได้จากเครื่องผู้ใช้",
+        "balanceBefore": 79,
+        "balanceAfter": 80
+      },
+      {
+        "id": 1763219966204,
+        "date": "2025-11-15T15:19:26.204Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขุดได้จากเครื่องผู้ใช้",
+        "balanceBefore": 80,
+        "balanceAfter": 81
+      },
+      {
+        "id": 1763219967368,
+        "date": "2025-11-15T15:19:27.368Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขุดได้จากเครื่องผู้ใช้",
+        "balanceBefore": 81,
+        "balanceAfter": 82
+      },
+      {
+        "id": 1763219968711,
+        "date": "2025-11-15T15:19:28.711Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขุดได้จากเครื่องผู้ใช้",
+        "balanceBefore": 82,
+        "balanceAfter": 83
+      },
+      {
+        "id": 1763219970260,
+        "date": "2025-11-15T15:19:30.260Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขุดได้จากเครื่องผู้ใช้",
+        "balanceBefore": 83,
+        "balanceAfter": 84
+      },
+      {
+        "id": 1763219971740,
+        "date": "2025-11-15T15:19:31.740Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขุดได้จากเครื่องผู้ใช้",
+        "balanceBefore": 84,
+        "balanceAfter": 85
+      },
+      {
+        "id": 1763219972902,
+        "date": "2025-11-15T15:19:32.902Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขุดได้จากเครื่องผู้ใช้",
+        "balanceBefore": 85,
+        "balanceAfter": 86
+      },
+      {
+        "id": 1763219974105,
+        "date": "2025-11-15T15:19:34.105Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขุดได้จากเครื่องผู้ใช้",
+        "balanceBefore": 86,
+        "balanceAfter": 87
+      },
+      {
+        "id": 1763219975257,
+        "date": "2025-11-15T15:19:35.257Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขุดได้จากเครื่องผู้ใช้",
+        "balanceBefore": 87,
+        "balanceAfter": 88
+      },
+      {
+        "id": 1763219976469,
+        "date": "2025-11-15T15:19:36.469Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขุดได้จากเครื่องผู้ใช้",
+        "balanceBefore": 88,
+        "balanceAfter": 89
+      },
+      {
+        "id": 1763219977628,
+        "date": "2025-11-15T15:19:37.628Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขุดได้จากเครื่องผู้ใช้",
+        "balanceBefore": 89,
+        "balanceAfter": 90
+      },
+      {
+        "id": 1763219978786,
+        "date": "2025-11-15T15:19:38.786Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขุดได้จากเครื่องผู้ใช้",
+        "balanceBefore": 90,
+        "balanceAfter": 91
+      },
+      {
+        "id": 1763219979918,
+        "date": "2025-11-15T15:19:39.918Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขุดได้จากเครื่องผู้ใช้",
+        "balanceBefore": 91,
+        "balanceAfter": 92
+      },
+      {
+        "id": 1763219981067,
+        "date": "2025-11-15T15:19:41.067Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขุดได้จากเครื่องผู้ใช้",
+        "balanceBefore": 92,
+        "balanceAfter": 93
+      },
+      {
+        "id": 1763219982225,
+        "date": "2025-11-15T15:19:42.225Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขุดได้จากเครื่องผู้ใช้",
+        "balanceBefore": 93,
+        "balanceAfter": 94
+      },
+      {
+        "id": 1763219983357,
+        "date": "2025-11-15T15:19:43.357Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขุดได้จากเครื่องผู้ใช้",
+        "balanceBefore": 94,
+        "balanceAfter": 95
+      },
+      {
+        "id": 1763219984495,
+        "date": "2025-11-15T15:19:44.495Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขุดได้จากเครื่องผู้ใช้",
+        "balanceBefore": 95,
+        "balanceAfter": 96
+      },
+      {
+        "id": 1763219985704,
+        "date": "2025-11-15T15:19:45.704Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขุดได้จากเครื่องผู้ใช้",
+        "balanceBefore": 96,
+        "balanceAfter": 97
+      },
+      {
+        "id": 1763219986925,
+        "date": "2025-11-15T15:19:46.925Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขุดได้จากเครื่องผู้ใช้",
+        "balanceBefore": 97,
+        "balanceAfter": 98
+      }
+    ],
+    "gamePassword": "FB4B6CB5",
+    "gamePasswordExpiry": 1763222051085,
+    "hashRate": 1,
+    "minedFromMachine": 611
+  },
+  "user_8398549939": {
+    "credits": 60,
+    "lastRequest": 1762420340941,
+    "farm": {
+      "planted": null,
+      "plantTime": 0
+    }
+  },
+  "user_8251568688": {
+    "credits": 74,
+    "lastRequest": 0,
+    "farm": {
+      "planted": null,
+      "plantTime": 0
+    }
+  },
+  "user_8494357259": {
+    "credits": 74,
+    "lastRequest": 0,
+    "waitingForBet": true
+  },
+  "user_7107704233": {
+    "credits": 13,
+    "lastRequest": 1762432242821,
+    "lastFreeClaim": 1762431867721,
+    "transactions": [
+      {
+        "id": 1762940271607,
+        "date": "2025-11-12T09:37:51.607Z",
+        "amount": -57,
+        "type": "spend",
+        "description": "ถูก ☃︎♡♢♣love ÿøu♦ ขโมยเครดิต",
+        "balanceBefore": 70,
+        "balanceAfter": 13
+      }
+    ]
+  },
+  "user_6007520425": {
+    "credits": 0,
+    "lastRequest": 1762431719036,
+    "lastFreeClaim": 1762431642273,
+    "shields": 1,
+    "shieldExpiry": 1762929833947,
+    "transactions": [
+      {
+        "id": 1762843433952,
+        "date": "2025-11-11T06:43:53.952Z",
+        "amount": -20,
+        "type": "spend",
+        "description": "ซื้อโล่ป้องกัน 1 อัน",
+        "balanceBefore": 70,
+        "balanceAfter": 50
+      },
+      {
+        "id": 1762843443073,
+        "date": "2025-11-11T06:44:03.073Z",
+        "amount": -50,
+        "type": "spend",
+        "description": "โดนจับขณะปล้น APIBOTOSPOS - ต้องจ่ายค่าปรับ",
+        "balanceBefore": 50,
+        "balanceAfter": 0
+      }
+    ],
+    "stealCooldown": 1762861443062,
+    "lastSteal": 1762843443062,
+    "gamePassword": "80F64D4F",
+    "gamePasswordExpiry": 1762845322009
+  },
+  "user_1001470386": {
+    "credits": 74,
+    "lastRequest": 0
+  },
+  "user_7864062844": {
+    "credits": 74,
+    "lastRequest": 0
+  },
+  "user_7624569509": {
+    "lastRequest": 1762448374602,
+    "waitingForBet": false,
+    "farm": {
+      "level": 1,
+      "xp": 0,
+      "plots": [],
+      "inventory": {},
+      "season": "summer",
+      "seasonChangedAt": 1762519926188,
+      "totalHarvest": 0,
+      "totalSold": 0
+    },
+    "cash": 1000,
+    "mine": {
+      "currentMiner": "basic",
+      "upgrades": {
+        "speed": 1,
+        "efficiency": 1,
+        "durability": 1
+      },
+      "marketplace": {},
+      "btc": 0,
+      "lastActive": 1762608305291,
+      "totalMined": 0,
+      "totalSold": 0,
+      "events": [],
+      "purchasedMiners": [
+        "basic"
+      ],
+      "overheatedUntil": 0,
+      "lastMiningStart": 1762608305291,
+      "miningEndTime": 1762610105291,
+      "miningExpectedBTC": 0.1
+    },
+    "lastFreeClaim": 1762940348169,
+    "credits": 51,
+    "gold": {
+      "currentClaim": null,
+      "ownedClaims": [],
+      "goldOunces": 0,
+      "fuel": 1000,
+      "equipment": {
+        "excavator": 1,
+        "washplant": 1,
+        "durability": 100
+      },
+      "operation": {
+        "endTime": 0,
+        "startTime": 0,
+        "status": "idle"
+      },
+      "stats": {
+        "totalMined": 0,
+        "totalSold": 0,
+        "totalRepairs": 0
+      }
+    },
+    "stealCooldown": 1762958271588,
+    "lastSteal": 1762940271588,
+    "transactions": [
+      {
+        "id": 1762686012203,
+        "date": "2025-11-09T11:00:12.203Z",
+        "amount": 5,
+        "type": "earn",
+        "description": "ขโมยเครดิตจาก Gg",
+        "balanceBefore": 0,
+        "balanceAfter": 5
+      },
+      {
+        "id": 1762940271602,
+        "date": "2025-11-12T09:37:51.602Z",
+        "amount": 57,
+        "type": "earn",
+        "description": "ขโมยเครดิตจาก Der",
+        "balanceBefore": 5,
+        "balanceAfter": 62
+      },
+      {
+        "id": 1762940430804,
+        "date": "2025-11-12T09:40:30.804Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 72,
+        "balanceAfter": 73
+      },
+      {
+        "id": 1762940430985,
+        "date": "2025-11-12T09:40:30.985Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 73,
+        "balanceAfter": 74
+      },
+      {
+        "id": 1762940450321,
+        "date": "2025-11-12T09:40:50.321Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 74,
+        "balanceAfter": 75
+      },
+      {
+        "id": 1762940450441,
+        "date": "2025-11-12T09:40:50.441Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 75,
+        "balanceAfter": 76
+      },
+      {
+        "id": 1762940474224,
+        "date": "2025-11-12T09:41:14.224Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 76,
+        "balanceAfter": 77
+      },
+      {
+        "id": 1762940474262,
+        "date": "2025-11-12T09:41:14.262Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 77,
+        "balanceAfter": 78
+      },
+      {
+        "id": 1762940474334,
+        "date": "2025-11-12T09:41:14.334Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 78,
+        "balanceAfter": 79
+      },
+      {
+        "id": 1762940483424,
+        "date": "2025-11-12T09:41:23.424Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 79,
+        "balanceAfter": 80
+      },
+      {
+        "id": 1762940485853,
+        "date": "2025-11-12T09:41:25.853Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 80,
+        "balanceAfter": 81
+      },
+      {
+        "id": 1762940494031,
+        "date": "2025-11-12T09:41:34.031Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 81,
+        "balanceAfter": 82
+      },
+      {
+        "id": 1762940494183,
+        "date": "2025-11-12T09:41:34.183Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 82,
+        "balanceAfter": 83
+      },
+      {
+        "id": 1762940513640,
+        "date": "2025-11-12T09:41:53.640Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 83,
+        "balanceAfter": 84
+      },
+      {
+        "id": 1762940513772,
+        "date": "2025-11-12T09:41:53.772Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 84,
+        "balanceAfter": 85
+      },
+      {
+        "id": 1762940528307,
+        "date": "2025-11-12T09:42:08.307Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 85,
+        "balanceAfter": 86
+      },
+      {
+        "id": 1762940528405,
+        "date": "2025-11-12T09:42:08.405Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 86,
+        "balanceAfter": 87
+      },
+      {
+        "id": 1762940528533,
+        "date": "2025-11-12T09:42:08.533Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 87,
+        "balanceAfter": 88
+      },
+      {
+        "id": 1762940545424,
+        "date": "2025-11-12T09:42:25.424Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 88,
+        "balanceAfter": 89
+      },
+      {
+        "id": 1762940556184,
+        "date": "2025-11-12T09:42:36.184Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 89,
+        "balanceAfter": 90
+      },
+      {
+        "id": 1762940556225,
+        "date": "2025-11-12T09:42:36.225Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 90,
+        "balanceAfter": 91
+      },
+      {
+        "id": 1762943595950,
+        "date": "2025-11-12T10:33:15.950Z",
+        "amount": -20,
+        "type": "spend",
+        "description": "ซื้อโล่ป้องกัน 1 อัน",
+        "balanceBefore": 91,
+        "balanceAfter": 71
+      },
+      {
+        "id": 1762949541985,
+        "date": "2025-11-12T12:12:21.985Z",
+        "amount": -20,
+        "type": "spend",
+        "description": "ซื้อโล่ป้องกัน 1 อัน",
+        "balanceBefore": 71,
+        "balanceAfter": 51
+      }
+    ],
+    "gamePassword": "F6C58B8F",
+    "gamePasswordExpiry": 1762942173455,
+    "shields": 1,
+    "shieldExpiry": 1763047275942
+  },
+  "user_6329398218": {
+    "credits": 0,
+    "lastRequest": 0,
+    "waitingForBet": false
+  },
+  "user_7879689268": {
+    "credits": 74,
+    "lastRequest": 0
+  },
+  "user_6732854032": {
+    "credits": 74,
+    "lastRequest": 0,
+    "lastFreeClaim": 1762763440023,
+    "shields": 1,
+    "shieldExpiry": 1762849905901,
+    "transactions": [
+      {
+        "id": 1762763505906,
+        "date": "2025-11-10T08:31:45.906Z",
+        "amount": -20,
+        "type": "spend",
+        "description": "ซื้อโล่ป้องกัน 1 อัน",
+        "balanceBefore": 94,
+        "balanceAfter": 74
+      }
+    ]
+  },
+  "farm_8227509553": {
+    "credits": 100,
+    "level": 1,
+    "xp": 0,
+    "plots": [],
+    "inventory": {},
+    "season": "spring",
+    "seasonChangedAt": 1762512521700,
+    "totalHarvest": 0,
+    "totalSold": 0
+  },
+  "user_6521505492": {
+    "credits": 74,
+    "lastRequest": 0
+  },
+  "user_5302945911": {
+    "credits": 74,
+    "lastRequest": 0
+  },
+  "user_7066129123": {
+    "credits": 33,
+    "lastRequest": 0,
+    "lastFreeClaim": 1762900557028,
+    "farm": {
+      "level": 1,
+      "xp": 0,
+      "plots": [],
+      "inventory": {},
+      "season": "winter",
+      "seasonChangedAt": 1762521306106,
+      "totalHarvest": 0,
+      "totalSold": 0
+    },
+    "mine": {
+      "currentMiner": "basic",
+      "upgrades": {
+        "speed": 1,
+        "efficiency": 1,
+        "durability": 1
+      },
+      "marketplace": {},
+      "btc": 0.002014861111111111,
+      "mining": {
+        "endTime": 1762521734263,
+        "expectedBTC": 1,
+        "startTime": 1762521434263
+      },
+      "lastActive": 1762521434263,
+      "totalMined": 0.002014861111111111,
+      "totalSold": 0,
+      "events": []
+    },
+    "transactions": [
+      {
+        "id": 1762906681095,
+        "date": "2025-11-12T00:18:01.095Z",
+        "amount": -61,
+        "type": "spend",
+        "description": "ถูก LOSO ขโมยเครดิต",
+        "balanceBefore": 94,
+        "balanceAfter": 33
+      }
+    ]
+  },
+  "user_1766974918": {
+    "lastRequest": 1762862149779,
+    "mine": {
+      "currentMiner": "ultimate",
+      "upgrades": {
+        "speed": 32.5,
+        "efficiency": 25,
+        "durability": 1
+      },
+      "marketplace": {
+        "supercooler": true
+      },
+      "btc": 19999.9,
+      "mining": null,
+      "lastActive": 1762740769908,
+      "totalMined": 56286753.44385805,
+      "totalSold": 56266753.54385805,
+      "events": [
+        {
+          "name": "Bitcoin Rally 🚀",
+          "time": 1762556467440
+        },
+        {
+          "name": "Mining Boom! 💥",
+          "time": 1762556454226
+        },
+        {
+          "name": "Mining Boom! 💥",
+          "time": 1762556354483
+        },
+        {
+          "name": "Network Upgrade 🔧",
+          "time": 1762556294262
+        },
+        {
+          "name": "Mining Boom! 💥",
+          "time": 1762556260358
+        }
+      ],
+      "ownedMiners": [],
+      "lastMiningStart": 1762740769908,
+      "miningEndTime": 1762740775446.4614,
+      "miningExpectedBTC": 500000,
+      "crashed": false,
+      "purchasedMiners": [
+        "basic",
+        "ultimate"
+      ],
+      "boostEndTime": 1762536439054,
+      "overheatedUntil": 0
+    },
+    "farm": {
+      "level": 5,
+      "xp": 195,
+      "plots": [],
+      "inventory": {
+        "apple": {
+          "amount": 1,
+          "harvestedAt": 1762616552880
+        }
+      },
+      "season": "fall",
+      "seasonChangedAt": 1762616552880,
+      "totalHarvest": 10,
+      "totalSold": 680,
+      "maxPlots": 2
+    },
+    "animal": {
+      "level": 20,
+      "xp": 3735,
+      "pens": [
+        {
+          "animal": "dragon",
+          "raisedAt": 1762616756383,
+          "growTime": 1762618556383,
+          "notified": false,
+          "sick": false
+        }
+      ],
+      "inventory": {},
+      "season": "fall",
+      "seasonChangedAt": 1762616414306,
+      "totalRaised": 115,
+      "totalSold": "184002200 (โบนัส +200 จากอีเวนต์!) 🎲4500200",
+      "lastEventCheck": 1762616730320,
+      "dailyClaimed": false
+    },
+    "space": {
+      "level": 1,
+      "xp": 0,
+      "currentShip": "basic",
+      "fuel": 50,
+      "missions": [],
+      "totalExplored": 0,
+      "totalBattles": 0
+    },
+    "equipment": {},
+    "waitingForBet": false,
+    "cash": 153530812,
+    "gold": {
+      "currentClaim": "motherlode",
+      "ownedClaims": [
+        "motherlode"
+      ],
+      "goldOunces": 470998,
+      "fuel": 72710821200,
+      "equipment": {
+        "excavator": 110,
+        "washplant": 21,
+        "durability": -65
+      },
+      "operation": {
+        "endTime": 1762616306902.5454,
+        "startTime": 1762616301448,
+        "status": "broken"
+      },
+      "stats": {
+        "totalMined": 491000,
+        "totalSold": 20002,
+        "totalRepairs": 26
+      }
+    },
+    "credits": 149718,
+    "lastFreeClaim": 1762848157426,
+    "transactions": [
+      {
+        "id": 1763082649422,
+        "date": "2025-11-14T01:10:49.422Z",
+        "amount": 110,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 144103,
+        "balanceAfter": 144213
+      },
+      {
+        "id": 1763082650256,
+        "date": "2025-11-14T01:10:50.256Z",
+        "amount": 110,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 144213,
+        "balanceAfter": 144323
+      },
+      {
+        "id": 1763082651099,
+        "date": "2025-11-14T01:10:51.099Z",
+        "amount": 110,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 144323,
+        "balanceAfter": 144433
+      },
+      {
+        "id": 1763082651931,
+        "date": "2025-11-14T01:10:51.931Z",
+        "amount": 110,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 144433,
+        "balanceAfter": 144543
+      },
+      {
+        "id": 1763082652775,
+        "date": "2025-11-14T01:10:52.775Z",
+        "amount": 110,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 144543,
+        "balanceAfter": 144653
+      },
+      {
+        "id": 1763082653615,
+        "date": "2025-11-14T01:10:53.615Z",
+        "amount": 110,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 144653,
+        "balanceAfter": 144763
+      },
+      {
+        "id": 1763082654452,
+        "date": "2025-11-14T01:10:54.452Z",
+        "amount": 110,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 144763,
+        "balanceAfter": 144873
+      },
+      {
+        "id": 1763082655282,
+        "date": "2025-11-14T01:10:55.282Z",
+        "amount": 111,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 144873,
+        "balanceAfter": 144984
+      },
+      {
+        "id": 1763082656778,
+        "date": "2025-11-14T01:10:56.778Z",
+        "amount": 111,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 144984,
+        "balanceAfter": 145095
+      },
+      {
+        "id": 1763082657703,
+        "date": "2025-11-14T01:10:57.703Z",
+        "amount": 111,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 145095,
+        "balanceAfter": 145206
+      },
+      {
+        "id": 1763082658635,
+        "date": "2025-11-14T01:10:58.635Z",
+        "amount": 111,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 145206,
+        "balanceAfter": 145317
+      },
+      {
+        "id": 1763082659657,
+        "date": "2025-11-14T01:10:59.657Z",
+        "amount": 111,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 145317,
+        "balanceAfter": 145428
+      },
+      {
+        "id": 1763082660602,
+        "date": "2025-11-14T01:11:00.602Z",
+        "amount": 111,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 145428,
+        "balanceAfter": 145539
+      },
+      {
+        "id": 1763082661399,
+        "date": "2025-11-14T01:11:01.399Z",
+        "amount": 111,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 145539,
+        "balanceAfter": 145650
+      },
+      {
+        "id": 1763082662206,
+        "date": "2025-11-14T01:11:02.206Z",
+        "amount": 111,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 145650,
+        "balanceAfter": 145761
+      },
+      {
+        "id": 1763082663005,
+        "date": "2025-11-14T01:11:03.005Z",
+        "amount": 111,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 145761,
+        "balanceAfter": 145872
+      },
+      {
+        "id": 1763082663787,
+        "date": "2025-11-14T01:11:03.787Z",
+        "amount": 111,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 145872,
+        "balanceAfter": 145983
+      },
+      {
+        "id": 1763082664644,
+        "date": "2025-11-14T01:11:04.644Z",
+        "amount": 112,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 145983,
+        "balanceAfter": 146095
+      },
+      {
+        "id": 1763082665471,
+        "date": "2025-11-14T01:11:05.471Z",
+        "amount": 112,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 146095,
+        "balanceAfter": 146207
+      },
+      {
+        "id": 1763082666279,
+        "date": "2025-11-14T01:11:06.279Z",
+        "amount": 112,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 146207,
+        "balanceAfter": 146319
+      },
+      {
+        "id": 1763082668187,
+        "date": "2025-11-14T01:11:08.187Z",
+        "amount": 112,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 146319,
+        "balanceAfter": 146431
+      },
+      {
+        "id": 1763082669374,
+        "date": "2025-11-14T01:11:09.374Z",
+        "amount": 112,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 146431,
+        "balanceAfter": 146543
+      },
+      {
+        "id": 1763082671298,
+        "date": "2025-11-14T01:11:11.298Z",
+        "amount": 112,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 146543,
+        "balanceAfter": 146655
+      },
+      {
+        "id": 1763082672269,
+        "date": "2025-11-14T01:11:12.269Z",
+        "amount": 112,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 146655,
+        "balanceAfter": 146767
+      },
+      {
+        "id": 1763082673231,
+        "date": "2025-11-14T01:11:13.231Z",
+        "amount": 112,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 146767,
+        "balanceAfter": 146879
+      },
+      {
+        "id": 1763082674243,
+        "date": "2025-11-14T01:11:14.243Z",
+        "amount": 112,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 146879,
+        "balanceAfter": 146991
+      },
+      {
+        "id": 1763082675254,
+        "date": "2025-11-14T01:11:15.254Z",
+        "amount": 112,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 146991,
+        "balanceAfter": 147103
+      },
+      {
+        "id": 1763082676298,
+        "date": "2025-11-14T01:11:16.298Z",
+        "amount": 113,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 147103,
+        "balanceAfter": 147216
+      },
+      {
+        "id": 1763082677432,
+        "date": "2025-11-14T01:11:17.432Z",
+        "amount": 113,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 147216,
+        "balanceAfter": 147329
+      },
+      {
+        "id": 1763082678406,
+        "date": "2025-11-14T01:11:18.406Z",
+        "amount": 113,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 147329,
+        "balanceAfter": 147442
+      },
+      {
+        "id": 1763082679310,
+        "date": "2025-11-14T01:11:19.310Z",
+        "amount": 113,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 147442,
+        "balanceAfter": 147555
+      },
+      {
+        "id": 1763082680153,
+        "date": "2025-11-14T01:11:20.153Z",
+        "amount": 113,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 147555,
+        "balanceAfter": 147668
+      },
+      {
+        "id": 1763082680933,
+        "date": "2025-11-14T01:11:20.933Z",
+        "amount": 113,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 147668,
+        "balanceAfter": 147781
+      },
+      {
+        "id": 1763082681708,
+        "date": "2025-11-14T01:11:21.708Z",
+        "amount": 113,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 147781,
+        "balanceAfter": 147894
+      },
+      {
+        "id": 1763082682496,
+        "date": "2025-11-14T01:11:22.496Z",
+        "amount": 113,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 147894,
+        "balanceAfter": 148007
+      },
+      {
+        "id": 1763082683279,
+        "date": "2025-11-14T01:11:23.279Z",
+        "amount": 113,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 148007,
+        "balanceAfter": 148120
+      },
+      {
+        "id": 1763082684069,
+        "date": "2025-11-14T01:11:24.069Z",
+        "amount": 113,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 148120,
+        "balanceAfter": 148233
+      },
+      {
+        "id": 1763082685176,
+        "date": "2025-11-14T01:11:25.176Z",
+        "amount": 114,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 148233,
+        "balanceAfter": 148347
+      },
+      {
+        "id": 1763082685985,
+        "date": "2025-11-14T01:11:25.985Z",
+        "amount": 114,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 148347,
+        "balanceAfter": 148461
+      },
+      {
+        "id": 1763082686762,
+        "date": "2025-11-14T01:11:26.762Z",
+        "amount": 114,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 148461,
+        "balanceAfter": 148575
+      },
+      {
+        "id": 1763082687569,
+        "date": "2025-11-14T01:11:27.569Z",
+        "amount": 114,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 148575,
+        "balanceAfter": 148689
+      },
+      {
+        "id": 1763082688419,
+        "date": "2025-11-14T01:11:28.419Z",
+        "amount": 114,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 148689,
+        "balanceAfter": 148803
+      },
+      {
+        "id": 1763082689326,
+        "date": "2025-11-14T01:11:29.326Z",
+        "amount": 114,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 148803,
+        "balanceAfter": 148917
+      },
+      {
+        "id": 1763082690120,
+        "date": "2025-11-14T01:11:30.120Z",
+        "amount": 114,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 148917,
+        "balanceAfter": 149031
+      },
+      {
+        "id": 1763082690925,
+        "date": "2025-11-14T01:11:30.925Z",
+        "amount": 114,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 149031,
+        "balanceAfter": 149145
+      },
+      {
+        "id": 1763082691720,
+        "date": "2025-11-14T01:11:31.720Z",
+        "amount": 114,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 149145,
+        "balanceAfter": 149259
+      },
+      {
+        "id": 1763082692530,
+        "date": "2025-11-14T01:11:32.530Z",
+        "amount": 114,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 149259,
+        "balanceAfter": 149373
+      },
+      {
+        "id": 1763082693331,
+        "date": "2025-11-14T01:11:33.331Z",
+        "amount": 115,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 149373,
+        "balanceAfter": 149488
+      },
+      {
+        "id": 1763082694138,
+        "date": "2025-11-14T01:11:34.138Z",
+        "amount": 115,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 149488,
+        "balanceAfter": 149603
+      },
+      {
+        "id": 1763082694913,
+        "date": "2025-11-14T01:11:34.913Z",
+        "amount": 115,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 149603,
+        "balanceAfter": 149718
+      }
+    ],
+    "stealCooldown": 1762896765651,
+    "lastSteal": 1762878765651,
+    "gamePassword": "726CA206",
+    "gamePasswordExpiry": 1763083570049,
+    "shields": 5,
+    "shieldExpiry": 1763001490669
+  },
+  "user_6376934124": {
+    "credits": 0,
+    "lastRequest": 0,
+    "waitingForBet": false
+  },
+  "market": {
+    "carrot": {
+      "supply": 2,
+      "lastUpdate": 1762591453107
+    },
+    "tomato": {
+      "supply": 0,
+      "lastUpdate": 1762528442947
+    },
+    "lettuce": {
+      "supply": 0,
+      "lastUpdate": 1762528442947
+    },
+    "strawberry": {
+      "supply": 0,
+      "lastUpdate": 1762528442947
+    },
+    "broccoli": {
+      "supply": 0,
+      "lastUpdate": 1762528442947
+    },
+    "cabbage": {
+      "supply": 0,
+      "lastUpdate": 1762528442947
+    },
+    "pea": {
+      "supply": 0,
+      "lastUpdate": 1762528442947
+    },
+    "radish": {
+      "supply": 0,
+      "lastUpdate": 1762528442947
+    },
+    "asparagus": {
+      "supply": 0,
+      "lastUpdate": 1762528442947
+    },
+    "rhubarb": {
+      "supply": 0,
+      "lastUpdate": 1762528442947
+    },
+    "corn": {
+      "supply": 0,
+      "lastUpdate": 1762528442947
+    },
+    "watermelon": {
+      "supply": 0,
+      "lastUpdate": 1762528442948
+    },
+    "eggplant": {
+      "supply": 0,
+      "lastUpdate": 1762528442948
+    },
+    "pepper": {
+      "supply": 0,
+      "lastUpdate": 1762528442948
+    },
+    "zucchini": {
+      "supply": 0,
+      "lastUpdate": 1762528442948
+    },
+    "cucumber": {
+      "supply": 0,
+      "lastUpdate": 1762528442948
+    },
+    "okra": {
+      "supply": 0,
+      "lastUpdate": 1762528442948
+    },
+    "bean": {
+      "supply": 0,
+      "lastUpdate": 1762528442948
+    },
+    "squash": {
+      "supply": 0,
+      "lastUpdate": 1762528442948
+    },
+    "melon": {
+      "supply": 0,
+      "lastUpdate": 1762528442948
+    },
+    "pumpkin": {
+      "supply": 2,
+      "lastUpdate": 1762528442952
+    },
+    "onion": {
+      "supply": 0,
+      "lastUpdate": 1762528442948
+    },
+    "spinach": {
+      "supply": 0,
+      "lastUpdate": 1762528442948
+    },
+    "beet": {
+      "supply": 0,
+      "lastUpdate": 1762528442948
+    },
+    "kale": {
+      "supply": 0,
+      "lastUpdate": 1762528442948
+    },
+    "turnip": {
+      "supply": 0,
+      "lastUpdate": 1762528442948
+    },
+    "apple": {
+      "supply": 0,
+      "lastUpdate": 1762528442948
+    },
+    "pear": {
+      "supply": 0,
+      "lastUpdate": 1762528442948
+    },
+    "grape": {
+      "supply": 0,
+      "lastUpdate": 1762528442948
+    },
+    "chestnut": {
+      "supply": 0,
+      "lastUpdate": 1762528442948
+    },
+    "potato": {
+      "supply": 0,
+      "lastUpdate": 1762528442948
+    },
+    "kale_winter": {
+      "supply": 0,
+      "lastUpdate": 1762528442948
+    },
+    "brussels": {
+      "supply": 0,
+      "lastUpdate": 1762528442948
+    },
+    "garlic": {
+      "supply": 0,
+      "lastUpdate": 1762528442948
+    },
+    "leek": {
+      "supply": 0,
+      "lastUpdate": 1762528442948
+    },
+    "parsnip": {
+      "supply": 0,
+      "lastUpdate": 1762528442948
+    },
+    "cauliflower": {
+      "supply": 0,
+      "lastUpdate": 1762528442948
+    },
+    "rutabaga": {
+      "supply": 0,
+      "lastUpdate": 1762528442948
+    },
+    "cranberry": {
+      "supply": 0,
+      "lastUpdate": 1762528442948
+    },
+    "orange": {
+      "supply": 0,
+      "lastUpdate": 1762528442948
+    }
+  },
+  "user_6198264504": {
+    "credits": 50,
+    "lastRequest": 0,
+    "animal": {
+      "level": 1,
+      "xp": 4,
+      "pens": [
+        {
+          "animal": "frog",
+          "raisedAt": 1762579400415,
+          "growTime": 1762579472415,
+          "notified": false,
+          "sick": false
+        },
+        {
+          "animal": "frog",
+          "raisedAt": 1762579400415,
+          "growTime": 1762579472415,
+          "notified": false,
+          "sick": false
+        },
+        {
+          "animal": "bee",
+          "raisedAt": 1762579433300,
+          "growTime": 1762579475300,
+          "notified": false,
+          "sick": false
+        }
+      ],
+      "inventory": {
+        "bee": 1
+      },
+      "season": "spring",
+      "seasonChangedAt": 1762579270553,
+      "totalRaised": 3,
+      "totalSold": 20,
+      "notifications": true,
+      "lastEventCheck": 1762579433299,
+      "dailyClaimed": false,
+      "friends": []
+    },
+    "lastFreeClaim": 1762579336609
+  },
+  "user_7878427806": {
+    "credits": 10,
+    "lastRequest": 0,
+    "mine": {
+      "currentMiner": "basic",
+      "upgrades": {
+        "speed": 1,
+        "efficiency": 1,
+        "durability": 1
+      },
+      "marketplace": {},
+      "btc": 1.3888888888888888e-7,
+      "mining": {
+        "endTime": 1762532579812,
+        "expectedBTC": 1,
+        "startTime": 1762532279812
+      },
+      "lastActive": 1762532279812,
+      "totalMined": 1.3888888888888888e-7,
+      "totalSold": 0,
+      "events": []
+    },
+    "waitingForBet": false,
+    "transactions": [
+      {
+        "id": 1762653029547,
+        "date": "2025-11-09T01:50:29.547Z",
+        "amount": -34,
+        "type": "spend",
+        "description": "ถูก Zero ขโมย",
+        "balanceBefore": 34,
+        "balanceAfter": 0
+      }
+    ],
+    "lastFreeClaim": 1762949762681,
+    "gamePassword": "54694DA0",
+    "gamePasswordExpiry": 1762951584151
+  },
+  "user_6504833875": {
+    "credits": 74,
+    "lastRequest": 0
+  },
+  "user_8142732442": {
+    "credits": 161,
+    "lastRequest": 1762547367447,
+    "lastFreeClaim": 1762942828402,
+    "mine": {
+      "currentMiner": "basic",
+      "upgrades": {
+        "speed": 1,
+        "efficiency": 1,
+        "durability": 1
+      },
+      "marketplace": {},
+      "btc": 0,
+      "mining": null,
+      "lastActive": 1762547248101,
+      "totalMined": 0,
+      "totalSold": 0,
+      "events": [],
+      "autoMining": false,
+      "lastAutoCheck": 1762547248100,
+      "minerCollection": [],
+      "purchasedMiners": [
+        "basic"
+      ],
+      "lastMiningStart": 1762547248101,
+      "miningEndTime": 1762547548101,
+      "miningExpectedBTC": 1,
+      "crashed": false
+    },
+    "transactions": [
+      {
+        "id": 1762878765666,
+        "date": "2025-11-11T16:32:45.666Z",
+        "amount": 48,
+        "type": "earn",
+        "description": "气 ถูกจับขณะปล้น - ได้รับค่าปรับ",
+        "balanceBefore": 90,
+        "balanceAfter": 138
+      },
+      {
+        "id": 1762885353951,
+        "date": "2025-11-11T18:22:33.951Z",
+        "amount": 3,
+        "type": "earn",
+        "description": "ขโมยเครดิตจาก Gd",
+        "balanceBefore": 148,
+        "balanceAfter": 151
+      }
+    ],
+    "stealCooldown": 1762903353943,
+    "lastSteal": 1762885353943
+  },
+  "user_6553587103": {
+    "credits": 74,
+    "lastRequest": 0
+  },
+  "user_5868570215": {
+    "lastRequest": 1762552544128,
+    "lastFreeClaim": 1762780138755,
+    "waitingForBet": false,
+    "mine": {
+      "currentMiner": "basic",
+      "upgrades": {
+        "speed": 1,
+        "efficiency": 1,
+        "durability": 1
+      },
+      "marketplace": {},
+      "btc": 0,
+      "mining": null,
+      "lastActive": 1762658836536,
+      "totalMined": 1,
+      "totalSold": 1,
+      "events": [],
+      "autoMining": false,
+      "lastAutoCheck": 1762553006388,
+      "minerCollection": [],
+      "purchasedMiners": [
+        "basic"
+      ],
+      "lastMiningStart": 1762658836536,
+      "miningEndTime": 1762662436536,
+      "miningExpectedBTC": 0.1,
+      "crashed": false,
+      "overheatedUntil": 1762662436536
+    },
+    "farm": {
+      "level": 1,
+      "xp": 0,
+      "plots": [],
+      "maxPlots": 2,
+      "inventory": {},
+      "season": "summer",
+      "seasonChangedAt": 1762553579952,
+      "totalHarvest": 0,
+      "totalSold": 0
+    },
+    "equipment": {},
+    "cash": 61,
+    "animal": {
+      "level": 1,
+      "xp": 0,
+      "pens": [],
+      "inventory": {},
+      "season": "fall",
+      "seasonChangedAt": 1762659782779,
+      "totalRaised": 0,
+      "totalSold": 0,
+      "notifications": true,
+      "lastEventCheck": 1762659782780,
+      "dailyClaimed": false,
+      "friends": []
+    },
+    "credits": 20
+  },
+  "user_6834903436": {
+    "lastRequest": 0,
+    "cash": 74,
+    "gold": {
+      "currentClaim": null,
+      "ownedClaims": [],
+      "goldOunces": 0,
+      "fuel": 1000,
+      "equipment": {
+        "excavator": 1,
+        "washplant": 1,
+        "durability": 100
+      },
+      "operation": {
+        "endTime": 0,
+        "startTime": 0,
+        "status": "idle"
+      },
+      "stats": {
+        "totalMined": 0,
+        "totalSold": 0,
+        "totalRepairs": 0
+      }
+    },
+    "lastFreeClaim": 1762559449267,
+    "credits": 0,
+    "waitingForBet": false
+  },
+  "_invites": {
+    "https://t.me/+-ylNi_ZIvMpmOWI1": {
+      "userId": 8227509553,
+      "userName": "Djjdj",
+      "createdAt": 1762559796471,
+      "used": false
+    },
+    "https://t.me/+AruxuojA8WU2ZTBl": {
+      "userId": 8114646575,
+      "userName": "Gg",
+      "createdAt": 1762577357952,
+      "used": false
+    },
+    "https://t.me/+TQxj_LEnUjdhYjJl": {
+      "userId": 8016010893,
+      "userName": "LOSO",
+      "createdAt": 1762945470844,
+      "used": false
+    }
+  },
+  "user_8355520151": {
+    "credits": 74,
+    "lastRequest": 0
+  },
+  "user_5911352728": {
+    "credits": 74,
+    "lastRequest": 0
+  },
+  "user_5741777468": {
+    "credits": 0,
+    "lastRequest": 0,
+    "waitingForBet": false
+  },
+  "user_8477733144": {
+    "credits": 84,
+    "lastRequest": 0,
+    "lastFreeClaim": 1762600653586,
+    "animal": {
+      "level": 1,
+      "xp": 0,
+      "pens": [],
+      "inventory": {},
+      "season": "winter",
+      "seasonChangedAt": 1762600685530,
+      "totalRaised": 0,
+      "totalSold": 0,
+      "notifications": true,
+      "lastEventCheck": 1762600685530,
+      "dailyClaimed": false,
+      "friends": []
+    }
+  },
+  "user_7219800330": {
+    "credits": 70,
+    "lastRequest": 1762604063067,
+    "lastFreeClaim": 1762604170293
+  },
+  "user_6411728674": {
+    "credits": 84,
+    "lastRequest": 0,
+    "lastFreeClaim": 1762611495135
+  },
+  "user_5272900472": {
+    "lastRequest": 1763017190331,
+    "cash": 74,
+    "gold": {
+      "currentClaim": null,
+      "ownedClaims": [],
+      "goldOunces": 0,
+      "fuel": 1000,
+      "equipment": {
+        "excavator": 1,
+        "washplant": 1,
+        "durability": 100
+      },
+      "operation": {
+        "endTime": 0,
+        "startTime": 0,
+        "status": "idle"
+      },
+      "stats": {
+        "totalMined": 0,
+        "totalSold": 0,
+        "totalRepairs": 0
+      }
+    },
+    "animal": {
+      "level": 22,
+      "xp": 4650,
+      "pens": [],
+      "inventory": {},
+      "season": "summer",
+      "seasonChangedAt": 1762741138605,
+      "totalRaised": 54,
+      "totalSold": 42500,
+      "notifications": true,
+      "lastEventCheck": 1762741138607,
+      "dailyClaimed": false,
+      "friends": []
+    },
+    "credits": 25760,
+    "waitingForBet": false,
+    "lastFreeClaim": 1763174564282,
+    "farm": {
+      "level": 1,
+      "xp": 0,
+      "plots": [],
+      "maxPlots": 2,
+      "inventory": {},
+      "season": "summer",
+      "seasonChangedAt": 1762654214848,
+      "totalHarvest": 0,
+      "totalSold": 0
+    },
+    "equipment": {},
+    "shields": 3,
+    "shieldExpiry": 1763137568755,
+    "transactions": [
+      {
+        "id": 1763017048232,
+        "date": "2025-11-13T06:57:28.232Z",
+        "amount": 34,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 24656,
+        "balanceAfter": 24690
+      },
+      {
+        "id": 1763017048282,
+        "date": "2025-11-13T06:57:28.282Z",
+        "amount": 34,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 24690,
+        "balanceAfter": 24724
+      },
+      {
+        "id": 1763017048366,
+        "date": "2025-11-13T06:57:28.366Z",
+        "amount": 34,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 24724,
+        "balanceAfter": 24758
+      },
+      {
+        "id": 1763017048413,
+        "date": "2025-11-13T06:57:28.413Z",
+        "amount": 34,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 24758,
+        "balanceAfter": 24792
+      },
+      {
+        "id": 1763017048493,
+        "date": "2025-11-13T06:57:28.493Z",
+        "amount": 34,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 24792,
+        "balanceAfter": 24826
+      },
+      {
+        "id": 1763017048545,
+        "date": "2025-11-13T06:57:28.545Z",
+        "amount": 34,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 24826,
+        "balanceAfter": 24860
+      },
+      {
+        "id": 1763017048631,
+        "date": "2025-11-13T06:57:28.631Z",
+        "amount": 34,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 24860,
+        "balanceAfter": 24894
+      },
+      {
+        "id": 1763017048688,
+        "date": "2025-11-13T06:57:28.688Z",
+        "amount": 35,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 24894,
+        "balanceAfter": 24929
+      },
+      {
+        "id": 1763017048773,
+        "date": "2025-11-13T06:57:28.773Z",
+        "amount": 35,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 24929,
+        "balanceAfter": 24964
+      },
+      {
+        "id": 1763017048848,
+        "date": "2025-11-13T06:57:28.848Z",
+        "amount": 35,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 24964,
+        "balanceAfter": 24999
+      },
+      {
+        "id": 1763017048941,
+        "date": "2025-11-13T06:57:28.941Z",
+        "amount": 35,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 24999,
+        "balanceAfter": 25034
+      },
+      {
+        "id": 1763017048981,
+        "date": "2025-11-13T06:57:28.981Z",
+        "amount": 35,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 25034,
+        "balanceAfter": 25069
+      },
+      {
+        "id": 1763017049062,
+        "date": "2025-11-13T06:57:29.062Z",
+        "amount": 35,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 25069,
+        "balanceAfter": 25104
+      },
+      {
+        "id": 1763017049159,
+        "date": "2025-11-13T06:57:29.159Z",
+        "amount": 35,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 25104,
+        "balanceAfter": 25139
+      },
+      {
+        "id": 1763017049444,
+        "date": "2025-11-13T06:57:29.444Z",
+        "amount": 35,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 25139,
+        "balanceAfter": 25174
+      },
+      {
+        "id": 1763017049499,
+        "date": "2025-11-13T06:57:29.499Z",
+        "amount": 35,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 25174,
+        "balanceAfter": 25209
+      },
+      {
+        "id": 1763017049567,
+        "date": "2025-11-13T06:57:29.567Z",
+        "amount": 35,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 25209,
+        "balanceAfter": 25244
+      },
+      {
+        "id": 1763017049646,
+        "date": "2025-11-13T06:57:29.646Z",
+        "amount": 36,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 25244,
+        "balanceAfter": 25280
+      },
+      {
+        "id": 1763017049696,
+        "date": "2025-11-13T06:57:29.696Z",
+        "amount": 36,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 25280,
+        "balanceAfter": 25316
+      },
+      {
+        "id": 1763017049774,
+        "date": "2025-11-13T06:57:29.774Z",
+        "amount": 36,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 25316,
+        "balanceAfter": 25352
+      },
+      {
+        "id": 1763017049881,
+        "date": "2025-11-13T06:57:29.881Z",
+        "amount": 36,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 25352,
+        "balanceAfter": 25388
+      },
+      {
+        "id": 1763017049896,
+        "date": "2025-11-13T06:57:29.896Z",
+        "amount": 36,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 25388,
+        "balanceAfter": 25424
+      },
+      {
+        "id": 1763017050062,
+        "date": "2025-11-13T06:57:30.062Z",
+        "amount": 36,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 25424,
+        "balanceAfter": 25460
+      },
+      {
+        "id": 1763017050090,
+        "date": "2025-11-13T06:57:30.090Z",
+        "amount": 36,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 25460,
+        "balanceAfter": 25496
+      },
+      {
+        "id": 1763017050184,
+        "date": "2025-11-13T06:57:30.184Z",
+        "amount": 36,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 25496,
+        "balanceAfter": 25532
+      },
+      {
+        "id": 1763017050251,
+        "date": "2025-11-13T06:57:30.251Z",
+        "amount": 36,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 25532,
+        "balanceAfter": 25568
+      },
+      {
+        "id": 1763017050349,
+        "date": "2025-11-13T06:57:30.349Z",
+        "amount": 36,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 25568,
+        "balanceAfter": 25604
+      },
+      {
+        "id": 1763017050406,
+        "date": "2025-11-13T06:57:30.406Z",
+        "amount": 37,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 25604,
+        "balanceAfter": 25641
+      },
+      {
+        "id": 1763017050492,
+        "date": "2025-11-13T06:57:30.492Z",
+        "amount": 37,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 25641,
+        "balanceAfter": 25678
+      },
+      {
+        "id": 1763017050600,
+        "date": "2025-11-13T06:57:30.600Z",
+        "amount": 37,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 25678,
+        "balanceAfter": 25715
+      },
+      {
+        "id": 1763017050642,
+        "date": "2025-11-13T06:57:30.642Z",
+        "amount": 37,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 25715,
+        "balanceAfter": 25752
+      },
+      {
+        "id": 1763017050712,
+        "date": "2025-11-13T06:57:30.712Z",
+        "amount": 37,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 25752,
+        "balanceAfter": 25789
+      },
+      {
+        "id": 1763017050792,
+        "date": "2025-11-13T06:57:30.792Z",
+        "amount": 37,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 25789,
+        "balanceAfter": 25826
+      },
+      {
+        "id": 1763017050851,
+        "date": "2025-11-13T06:57:30.851Z",
+        "amount": 37,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 25826,
+        "balanceAfter": 25863
+      },
+      {
+        "id": 1763017050930,
+        "date": "2025-11-13T06:57:30.930Z",
+        "amount": 37,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 25863,
+        "balanceAfter": 25900
+      },
+      {
+        "id": 1763017051027,
+        "date": "2025-11-13T06:57:31.027Z",
+        "amount": 37,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 25900,
+        "balanceAfter": 25937
+      },
+      {
+        "id": 1763017051261,
+        "date": "2025-11-13T06:57:31.261Z",
+        "amount": 37,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 25937,
+        "balanceAfter": 25974
+      },
+      {
+        "id": 1763017051291,
+        "date": "2025-11-13T06:57:31.291Z",
+        "amount": 38,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 25974,
+        "balanceAfter": 26012
+      },
+      {
+        "id": 1763017051337,
+        "date": "2025-11-13T06:57:31.337Z",
+        "amount": 38,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 26012,
+        "balanceAfter": 26050
+      },
+      {
+        "id": 1763017051380,
+        "date": "2025-11-13T06:57:31.380Z",
+        "amount": 38,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 26050,
+        "balanceAfter": 26088
+      },
+      {
+        "id": 1763017051464,
+        "date": "2025-11-13T06:57:31.464Z",
+        "amount": 38,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 26088,
+        "balanceAfter": 26126
+      },
+      {
+        "id": 1763017051569,
+        "date": "2025-11-13T06:57:31.569Z",
+        "amount": 38,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 26126,
+        "balanceAfter": 26164
+      },
+      {
+        "id": 1763017051665,
+        "date": "2025-11-13T06:57:31.665Z",
+        "amount": 38,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 26164,
+        "balanceAfter": 26202
+      },
+      {
+        "id": 1763017051724,
+        "date": "2025-11-13T06:57:31.724Z",
+        "amount": 38,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 26202,
+        "balanceAfter": 26240
+      },
+      {
+        "id": 1763017051826,
+        "date": "2025-11-13T06:57:31.826Z",
+        "amount": 38,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 26240,
+        "balanceAfter": 26278
+      },
+      {
+        "id": 1763017051853,
+        "date": "2025-11-13T06:57:31.853Z",
+        "amount": 38,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 26278,
+        "balanceAfter": 26316
+      },
+      {
+        "id": 1763017052018,
+        "date": "2025-11-13T06:57:32.018Z",
+        "amount": 38,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 26316,
+        "balanceAfter": 26354
+      },
+      {
+        "id": 1763017052134,
+        "date": "2025-11-13T06:57:32.134Z",
+        "amount": 39,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 26354,
+        "balanceAfter": 26393
+      },
+      {
+        "id": 1763017052187,
+        "date": "2025-11-13T06:57:32.187Z",
+        "amount": 39,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 26393,
+        "balanceAfter": 26432
+      },
+      {
+        "id": 1763017212944,
+        "date": "2025-11-13T07:00:12.944Z",
+        "amount": -20,
+        "type": "spend",
+        "description": "ซื้อโล่ป้องกัน 1 อัน",
+        "balanceBefore": 25770,
+        "balanceAfter": 25750
+      }
+    ],
+    "gamePassword": "CBC4B019",
+    "gamePasswordExpiry": 1763019039072,
+    "quests": [
+      {
+        "id": "harvest_5",
+        "name": "เก็บเกี่ยว 5 ครั้ง",
+        "progress": 0,
+        "target": 5,
+        "reward": 15,
+        "type": "harvest",
+        "claimed": false
+      },
+      {
+        "id": "plant_10",
+        "name": "ปลูกผัก 10 ครั้ง",
+        "progress": 0,
+        "target": 10,
+        "reward": 20,
+        "type": "plant",
+        "claimed": false
+      },
+      {
+        "id": "water_8",
+        "name": "รดน้ำ 8 ครั้ง",
+        "progress": 0,
+        "target": 8,
+        "reward": 12,
+        "type": "water",
+        "claimed": false
+      },
+      {
+        "id": "earn_100",
+        "name": "หาเครดิต 100",
+        "progress": 0,
+        "target": 100,
+        "reward": 30,
+        "type": "earn",
+        "claimed": false
+      }
+    ],
+    "weather": {
+      "type": "sunny",
+      "icon": "☀️",
+      "growthBonus": 1.3
+    },
+    "market": {
+      "carrot": {
+        "buy": 3,
+        "sell": 2
+      },
+      "corn": {
+        "buy": 7,
+        "sell": 5
+      },
+      "potato": {
+        "buy": 4,
+        "sell": 3
+      },
+      "tomato": {
+        "buy": 8,
+        "sell": 6
+      },
+      "cucumber": {
+        "buy": 4,
+        "sell": 3
+      },
+      "lettuce": {
+        "buy": 3,
+        "sell": 2
+      },
+      "garlic": {
+        "buy": 7,
+        "sell": 6
+      },
+      "onion": {
+        "buy": 5,
+        "sell": 3
+      },
+      "strawberry": {
+        "buy": 8,
+        "sell": 6
+      },
+      "grape": {
+        "buy": 10,
+        "sell": 8
+      },
+      "watermelon": {
+        "buy": 13,
+        "sell": 10
+      },
+      "pumpkin": {
+        "buy": 12,
+        "sell": 10
+      }
+    }
+  },
+  "user_8061725765": {
+    "credits": 72,
+    "lastRequest": 1762653045444,
+    "animal": {
+      "level": 1,
+      "xp": 5,
+      "pens": [
+        {
+          "animal": "chicken",
+          "raisedAt": 1762653076803,
+          "growTime": 1762653196803,
+          "notified": false,
+          "sick": false
+        }
+      ],
+      "inventory": {
+        "chicken": 1
+      },
+      "season": "winter",
+      "seasonChangedAt": 1762653076801,
+      "totalRaised": 1,
+      "totalSold": 0,
+      "notifications": true,
+      "lastEventCheck": 1762653076802,
+      "dailyClaimed": false,
+      "friends": []
+    },
+    "waitingForBet": true,
+    "transactions": [
+      {
+        "id": 1762653029552,
+        "date": "2025-11-09T01:50:29.552Z",
+        "amount": 34,
+        "type": "earn",
+        "description": "ขโมยจาก NON",
+        "balanceBefore": 10,
+        "balanceAfter": 44
+      },
+      {
+        "id": 1762913391605,
+        "date": "2025-11-12T02:09:51.605Z",
+        "amount": 47,
+        "type": "earn",
+        "description": "ขโมยเครดิตจาก APIBOTOSPOS",
+        "balanceBefore": 10,
+        "balanceAfter": 57
+      },
+      {
+        "id": 1762913470503,
+        "date": "2025-11-12T02:11:10.503Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 57,
+        "balanceAfter": 58
+      },
+      {
+        "id": 1762913485935,
+        "date": "2025-11-12T02:11:25.935Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 58,
+        "balanceAfter": 59
+      },
+      {
+        "id": 1762913486550,
+        "date": "2025-11-12T02:11:26.550Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 59,
+        "balanceAfter": 60
+      },
+      {
+        "id": 1762913486761,
+        "date": "2025-11-12T02:11:26.761Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 60,
+        "balanceAfter": 61
+      },
+      {
+        "id": 1762913501490,
+        "date": "2025-11-12T02:11:41.490Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 61,
+        "balanceAfter": 62
+      },
+      {
+        "id": 1762913501496,
+        "date": "2025-11-12T02:11:41.496Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 62,
+        "balanceAfter": 63
+      },
+      {
+        "id": 1762913511323,
+        "date": "2025-11-12T02:11:51.323Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 63,
+        "balanceAfter": 64
+      },
+      {
+        "id": 1762913519055,
+        "date": "2025-11-12T02:11:59.055Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 64,
+        "balanceAfter": 65
+      },
+      {
+        "id": 1762913529744,
+        "date": "2025-11-12T02:12:09.744Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 65,
+        "balanceAfter": 66
+      },
+      {
+        "id": 1762913529765,
+        "date": "2025-11-12T02:12:09.765Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 66,
+        "balanceAfter": 67
+      },
+      {
+        "id": 1762913545076,
+        "date": "2025-11-12T02:12:25.076Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 67,
+        "balanceAfter": 68
+      },
+      {
+        "id": 1762913551681,
+        "date": "2025-11-12T02:12:31.681Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 68,
+        "balanceAfter": 69
+      },
+      {
+        "id": 1762913566033,
+        "date": "2025-11-12T02:12:46.033Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 69,
+        "balanceAfter": 70
+      },
+      {
+        "id": 1762913575964,
+        "date": "2025-11-12T02:12:55.964Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 70,
+        "balanceAfter": 71
+      },
+      {
+        "id": 1762913576264,
+        "date": "2025-11-12T02:12:56.264Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 71,
+        "balanceAfter": 72
+      }
+    ],
+    "lastFreeClaim": 1762913333864,
+    "stealCooldown": 1762931391595,
+    "lastSteal": 1762913391595,
+    "gamePassword": "460FE9EF",
+    "gamePasswordExpiry": 1762915216928
+  },
+  "user_5655665392": {
+    "credits": 74,
+    "lastRequest": 0,
+    "transactions": [
+      {
+        "id": 1762648762838,
+        "date": "2025-11-09T00:39:22.838Z",
+        "amount": 15,
+        "type": "earn",
+        "description": "เครดิตเริ่มต้น",
+        "balanceBefore": 0,
+        "balanceAfter": 15
+      },
+      {
+        "id": 1762648762842,
+        "date": "2025-11-09T00:39:22.842Z",
+        "amount": 59,
+        "type": "earn",
+        "description": "",
+        "balanceBefore": 15,
+        "balanceAfter": 74
+      }
+    ],
+    "createdAt": "2025-11-09T00:39:22.837Z",
+    "shields": 0,
+    "lastSteal": 0,
+    "stealCooldown": 0
+  },
+  "user_6308954247": {
+    "credits": 74,
+    "lastRequest": 0,
+    "transactions": [
+      {
+        "id": 1762659430668,
+        "date": "2025-11-09T03:37:10.668Z",
+        "amount": 15,
+        "type": "earn",
+        "description": "เครดิตเริ่มต้น",
+        "balanceBefore": 0,
+        "balanceAfter": 15
+      },
+      {
+        "id": 1762659430675,
+        "date": "2025-11-09T03:37:10.675Z",
+        "amount": 59,
+        "type": "earn",
+        "description": "",
+        "balanceBefore": 15,
+        "balanceAfter": 74
+      }
+    ],
+    "createdAt": "2025-11-09T03:37:10.668Z",
+    "shields": 0,
+    "lastSteal": 0,
+    "stealCooldown": 0
+  },
+  "user_5951081105": {
+    "credits": 74,
+    "lastRequest": 0,
+    "transactions": [
+      {
+        "id": 1762663791881,
+        "date": "2025-11-09T04:49:51.881Z",
+        "amount": 15,
+        "type": "earn",
+        "description": "เครดิตเริ่มต้น",
+        "balanceBefore": 0,
+        "balanceAfter": 15
+      },
+      {
+        "id": 1762663791886,
+        "date": "2025-11-09T04:49:51.886Z",
+        "amount": 59,
+        "type": "earn",
+        "description": "",
+        "balanceBefore": 15,
+        "balanceAfter": 74
+      }
+    ],
+    "createdAt": "2025-11-09T04:49:51.881Z",
+    "shields": 0,
+    "lastSteal": 0,
+    "stealCooldown": 0
+  },
+  "user_7138871604": {
+    "lastRequest": 0,
+    "transactions": [
+      {
+        "id": 1762673482722,
+        "date": "2025-11-09T07:31:22.722Z",
+        "amount": 15,
+        "type": "earn",
+        "description": "เครดิตเริ่มต้น",
+        "balanceBefore": 0,
+        "balanceAfter": 15
+      },
+      {
+        "id": 1762673482727,
+        "date": "2025-11-09T07:31:22.727Z",
+        "amount": 59,
+        "type": "earn",
+        "description": "",
+        "balanceBefore": 15,
+        "balanceAfter": 74
+      }
+    ],
+    "createdAt": "2025-11-09T07:31:22.722Z",
+    "shields": 0,
+    "lastSteal": 0,
+    "stealCooldown": 0,
+    "lastFreeClaim": 1762673582165,
+    "farm": {
+      "level": 1,
+      "xp": 0,
+      "plots": [],
+      "maxPlots": 2,
+      "inventory": {},
+      "season": "summer",
+      "seasonChangedAt": 1762673605949,
+      "totalHarvest": 0,
+      "totalSold": 0
+    },
+    "equipment": {},
+    "cash": 84,
+    "mine": {
+      "currentMiner": "basic",
+      "upgrades": {
+        "speed": 1,
+        "efficiency": 1,
+        "durability": 1
+      },
+      "marketplace": {},
+      "btc": 0,
+      "lastActive": 1762673788223,
+      "totalMined": 0,
+      "totalSold": 0,
+      "events": [],
+      "purchasedMiners": [
+        "basic"
+      ],
+      "overheatedUntil": 0,
+      "lastMiningStart": 1762673714894,
+      "miningEndTime": 1762675514894,
+      "miningExpectedBTC": 0.1
+    }
+  },
+  "user_7983134340": {
+    "lastRequest": 1763112523047,
+    "transactions": [
+      {
+        "id": 1763126531729,
+        "date": "2025-11-14T13:22:11.729Z",
+        "amount": 26,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 87739,
+        "balanceAfter": 87765
+      },
+      {
+        "id": 1763126531737,
+        "date": "2025-11-14T13:22:11.737Z",
+        "amount": 26,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 87765,
+        "balanceAfter": 87791
+      },
+      {
+        "id": 1763126531765,
+        "date": "2025-11-14T13:22:11.765Z",
+        "amount": 26,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 87791,
+        "balanceAfter": 87817
+      },
+      {
+        "id": 1763126531779,
+        "date": "2025-11-14T13:22:11.779Z",
+        "amount": 26,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 87817,
+        "balanceAfter": 87843
+      },
+      {
+        "id": 1763126531789,
+        "date": "2025-11-14T13:22:11.789Z",
+        "amount": 26,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 87843,
+        "balanceAfter": 87869
+      },
+      {
+        "id": 1763126531812,
+        "date": "2025-11-14T13:22:11.812Z",
+        "amount": 26,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 87869,
+        "balanceAfter": 87895
+      },
+      {
+        "id": 1763126531821,
+        "date": "2025-11-14T13:22:11.821Z",
+        "amount": 26,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 87895,
+        "balanceAfter": 87921
+      },
+      {
+        "id": 1763126531829,
+        "date": "2025-11-14T13:22:11.829Z",
+        "amount": 26,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 87921,
+        "balanceAfter": 87947
+      },
+      {
+        "id": 1763126531845,
+        "date": "2025-11-14T13:22:11.845Z",
+        "amount": 26,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 87947,
+        "balanceAfter": 87973
+      },
+      {
+        "id": 1763126531867,
+        "date": "2025-11-14T13:22:11.867Z",
+        "amount": 27,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 87973,
+        "balanceAfter": 88000
+      },
+      {
+        "id": 1763126531875,
+        "date": "2025-11-14T13:22:11.875Z",
+        "amount": 27,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 88000,
+        "balanceAfter": 88027
+      },
+      {
+        "id": 1763126531884,
+        "date": "2025-11-14T13:22:11.884Z",
+        "amount": 27,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 88027,
+        "balanceAfter": 88054
+      },
+      {
+        "id": 1763126531919,
+        "date": "2025-11-14T13:22:11.919Z",
+        "amount": 27,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 88054,
+        "balanceAfter": 88081
+      },
+      {
+        "id": 1763126531927,
+        "date": "2025-11-14T13:22:11.927Z",
+        "amount": 27,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 88081,
+        "balanceAfter": 88108
+      },
+      {
+        "id": 1763126531943,
+        "date": "2025-11-14T13:22:11.943Z",
+        "amount": 27,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 88108,
+        "balanceAfter": 88135
+      },
+      {
+        "id": 1763126531961,
+        "date": "2025-11-14T13:22:11.961Z",
+        "amount": 27,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 88135,
+        "balanceAfter": 88162
+      },
+      {
+        "id": 1763126531971,
+        "date": "2025-11-14T13:22:11.971Z",
+        "amount": 27,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 88162,
+        "balanceAfter": 88189
+      },
+      {
+        "id": 1763126531979,
+        "date": "2025-11-14T13:22:11.979Z",
+        "amount": 27,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 88189,
+        "balanceAfter": 88216
+      },
+      {
+        "id": 1763126532023,
+        "date": "2025-11-14T13:22:12.023Z",
+        "amount": 27,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 88216,
+        "balanceAfter": 88243
+      },
+      {
+        "id": 1763126532039,
+        "date": "2025-11-14T13:22:12.039Z",
+        "amount": 28,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 88243,
+        "balanceAfter": 88271
+      },
+      {
+        "id": 1763126532048,
+        "date": "2025-11-14T13:22:12.048Z",
+        "amount": 28,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 88271,
+        "balanceAfter": 88299
+      },
+      {
+        "id": 1763126532061,
+        "date": "2025-11-14T13:22:12.061Z",
+        "amount": 28,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 88299,
+        "balanceAfter": 88327
+      },
+      {
+        "id": 1763126532069,
+        "date": "2025-11-14T13:22:12.069Z",
+        "amount": 28,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 88327,
+        "balanceAfter": 88355
+      },
+      {
+        "id": 1763126532075,
+        "date": "2025-11-14T13:22:12.075Z",
+        "amount": 28,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 88355,
+        "balanceAfter": 88383
+      },
+      {
+        "id": 1763126532124,
+        "date": "2025-11-14T13:22:12.124Z",
+        "amount": 28,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 88383,
+        "balanceAfter": 88411
+      },
+      {
+        "id": 1763126532162,
+        "date": "2025-11-14T13:22:12.162Z",
+        "amount": 28,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 88411,
+        "balanceAfter": 88439
+      },
+      {
+        "id": 1763126532167,
+        "date": "2025-11-14T13:22:12.167Z",
+        "amount": 28,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 88439,
+        "balanceAfter": 88467
+      },
+      {
+        "id": 1763126532193,
+        "date": "2025-11-14T13:22:12.193Z",
+        "amount": 28,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 88467,
+        "balanceAfter": 88495
+      },
+      {
+        "id": 1763126532201,
+        "date": "2025-11-14T13:22:12.201Z",
+        "amount": 28,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 88495,
+        "balanceAfter": 88523
+      },
+      {
+        "id": 1763126532209,
+        "date": "2025-11-14T13:22:12.209Z",
+        "amount": 29,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 88523,
+        "balanceAfter": 88552
+      },
+      {
+        "id": 1763126532215,
+        "date": "2025-11-14T13:22:12.215Z",
+        "amount": 29,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 88552,
+        "balanceAfter": 88581
+      },
+      {
+        "id": 1763126532279,
+        "date": "2025-11-14T13:22:12.279Z",
+        "amount": 29,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 88581,
+        "balanceAfter": 88610
+      },
+      {
+        "id": 1763126532288,
+        "date": "2025-11-14T13:22:12.288Z",
+        "amount": 29,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 88610,
+        "balanceAfter": 88639
+      },
+      {
+        "id": 1763126532297,
+        "date": "2025-11-14T13:22:12.297Z",
+        "amount": 29,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 88639,
+        "balanceAfter": 88668
+      },
+      {
+        "id": 1763126532305,
+        "date": "2025-11-14T13:22:12.305Z",
+        "amount": 29,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 88668,
+        "balanceAfter": 88697
+      },
+      {
+        "id": 1763126532312,
+        "date": "2025-11-14T13:22:12.312Z",
+        "amount": 29,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 88697,
+        "balanceAfter": 88726
+      },
+      {
+        "id": 1763126532320,
+        "date": "2025-11-14T13:22:12.320Z",
+        "amount": 29,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 88726,
+        "balanceAfter": 88755
+      },
+      {
+        "id": 1763126532353,
+        "date": "2025-11-14T13:22:12.353Z",
+        "amount": 29,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 88755,
+        "balanceAfter": 88784
+      },
+      {
+        "id": 1763126532378,
+        "date": "2025-11-14T13:22:12.378Z",
+        "amount": 29,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 88784,
+        "balanceAfter": 88813
+      },
+      {
+        "id": 1763126532386,
+        "date": "2025-11-14T13:22:12.386Z",
+        "amount": 30,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 88813,
+        "balanceAfter": 88843
+      },
+      {
+        "id": 1763126532414,
+        "date": "2025-11-14T13:22:12.414Z",
+        "amount": 30,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 88843,
+        "balanceAfter": 88873
+      },
+      {
+        "id": 1763126532419,
+        "date": "2025-11-14T13:22:12.419Z",
+        "amount": 30,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 88873,
+        "balanceAfter": 88903
+      },
+      {
+        "id": 1763126532432,
+        "date": "2025-11-14T13:22:12.432Z",
+        "amount": 30,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 88903,
+        "balanceAfter": 88933
+      },
+      {
+        "id": 1763126532439,
+        "date": "2025-11-14T13:22:12.439Z",
+        "amount": 30,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 88933,
+        "balanceAfter": 88963
+      },
+      {
+        "id": 1763126532458,
+        "date": "2025-11-14T13:22:12.458Z",
+        "amount": 30,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 88963,
+        "balanceAfter": 88993
+      },
+      {
+        "id": 1763126532465,
+        "date": "2025-11-14T13:22:12.465Z",
+        "amount": 30,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 88993,
+        "balanceAfter": 89023
+      },
+      {
+        "id": 1763126532522,
+        "date": "2025-11-14T13:22:12.522Z",
+        "amount": 30,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 89023,
+        "balanceAfter": 89053
+      },
+      {
+        "id": 1763126532546,
+        "date": "2025-11-14T13:22:12.546Z",
+        "amount": 30,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 89053,
+        "balanceAfter": 89083
+      },
+      {
+        "id": 1763126532554,
+        "date": "2025-11-14T13:22:12.554Z",
+        "amount": 30,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 89083,
+        "balanceAfter": 89113
+      },
+      {
+        "id": 1763126532560,
+        "date": "2025-11-14T13:22:12.560Z",
+        "amount": 31,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 89113,
+        "balanceAfter": 89144
+      }
+    ],
+    "createdAt": "2025-11-09T09:56:33.779Z",
+    "shields": 6,
+    "lastSteal": 1763111464825,
+    "stealCooldown": 1763129464825,
+    "lastFreeClaim": 1763111474740,
+    "cash": 84,
+    "mine": {
+      "currentMiner": "basic",
+      "upgrades": {
+        "speed": 1,
+        "efficiency": 1,
+        "durability": 1
+      },
+      "marketplace": {},
+      "btc": 0,
+      "lastActive": 1762682245180,
+      "totalMined": 0,
+      "totalSold": 0,
+      "events": [],
+      "purchasedMiners": [
+        "basic"
+      ],
+      "overheatedUntil": 0,
+      "lastMiningStart": 1762682245180,
+      "miningEndTime": 1762684045180,
+      "miningExpectedBTC": 0.1
+    },
+    "credits": 89144,
+    "gamePassword": "B920F65A",
+    "gamePasswordExpiry": 1763127004994,
+    "shieldExpiry": 1763198828393
+  },
+  "user_5508942508": {
+    "credits": 74,
+    "lastRequest": 0,
+    "transactions": [
+      {
+        "id": 1762683966246,
+        "date": "2025-11-09T10:26:06.246Z",
+        "amount": 15,
+        "type": "earn",
+        "description": "เครดิตเริ่มต้น",
+        "balanceBefore": 0,
+        "balanceAfter": 15
+      },
+      {
+        "id": 1762683966250,
+        "date": "2025-11-09T10:26:06.250Z",
+        "amount": 59,
+        "type": "earn",
+        "description": "",
+        "balanceBefore": 15,
+        "balanceAfter": 74
+      }
+    ],
+    "createdAt": "2025-11-09T10:26:06.246Z",
+    "shields": 0,
+    "lastSteal": 0,
+    "stealCooldown": 0
+  },
+  "user_6023610192": {
+    "credits": 74,
+    "lastRequest": 0,
+    "transactions": [
+      {
+        "id": 1762684695024,
+        "date": "2025-11-09T10:38:15.024Z",
+        "amount": 15,
+        "type": "earn",
+        "description": "เครดิตเริ่มต้น",
+        "balanceBefore": 0,
+        "balanceAfter": 15
+      },
+      {
+        "id": 1762684695030,
+        "date": "2025-11-09T10:38:15.030Z",
+        "amount": 59,
+        "type": "earn",
+        "description": "",
+        "balanceBefore": 15,
+        "balanceAfter": 74
+      }
+    ],
+    "createdAt": "2025-11-09T10:38:15.024Z",
+    "shields": 0,
+    "lastSteal": 0,
+    "stealCooldown": 0
+  },
+  "user_5227788321": {
+    "credits": 84,
+    "lastRequest": 0,
+    "transactions": [
+      {
+        "id": 1762690971219,
+        "date": "2025-11-09T12:22:51.219Z",
+        "amount": 15,
+        "type": "earn",
+        "description": "เครดิตเริ่มต้น",
+        "balanceBefore": 0,
+        "balanceAfter": 15
+      },
+      {
+        "id": 1762690971224,
+        "date": "2025-11-09T12:22:51.224Z",
+        "amount": 59,
+        "type": "earn",
+        "description": "",
+        "balanceBefore": 15,
+        "balanceAfter": 74
+      }
+    ],
+    "createdAt": "2025-11-09T12:22:51.219Z",
+    "shields": 0,
+    "lastSteal": 0,
+    "stealCooldown": 0,
+    "lastFreeClaim": 1762691086193
+  },
+  "user_2072093753": {
+    "credits": 17,
+    "lastRequest": 1762972650884,
+    "transactions": [
+      {
+        "id": 1762971212548,
+        "date": "2025-11-12T18:13:32.548Z",
+        "amount": 3,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 118,
+        "balanceAfter": 121
+      },
+      {
+        "id": 1762971212556,
+        "date": "2025-11-12T18:13:32.556Z",
+        "amount": 3,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 121,
+        "balanceAfter": 124
+      },
+      {
+        "id": 1762971212563,
+        "date": "2025-11-12T18:13:32.563Z",
+        "amount": 3,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 124,
+        "balanceAfter": 127
+      },
+      {
+        "id": 1762971212594,
+        "date": "2025-11-12T18:13:32.594Z",
+        "amount": 3,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 127,
+        "balanceAfter": 130
+      },
+      {
+        "id": 1762971212599,
+        "date": "2025-11-12T18:13:32.599Z",
+        "amount": 3,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 130,
+        "balanceAfter": 133
+      },
+      {
+        "id": 1762971212605,
+        "date": "2025-11-12T18:13:32.605Z",
+        "amount": 4,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 133,
+        "balanceAfter": 137
+      },
+      {
+        "id": 1762971212610,
+        "date": "2025-11-12T18:13:32.610Z",
+        "amount": 4,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 137,
+        "balanceAfter": 141
+      },
+      {
+        "id": 1762971212616,
+        "date": "2025-11-12T18:13:32.616Z",
+        "amount": 3,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 141,
+        "balanceAfter": 144
+      },
+      {
+        "id": 1762971666937,
+        "date": "2025-11-12T18:21:06.937Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 144,
+        "balanceAfter": 145
+      },
+      {
+        "id": 1762971667013,
+        "date": "2025-11-12T18:21:07.013Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 145,
+        "balanceAfter": 146
+      },
+      {
+        "id": 1762971667190,
+        "date": "2025-11-12T18:21:07.190Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 146,
+        "balanceAfter": 147
+      },
+      {
+        "id": 1762971699110,
+        "date": "2025-11-12T18:21:39.110Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 147,
+        "balanceAfter": 148
+      },
+      {
+        "id": 1762971699312,
+        "date": "2025-11-12T18:21:39.312Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 148,
+        "balanceAfter": 149
+      },
+      {
+        "id": 1762971719517,
+        "date": "2025-11-12T18:21:59.517Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 149,
+        "balanceAfter": 150
+      },
+      {
+        "id": 1762971719638,
+        "date": "2025-11-12T18:21:59.638Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 150,
+        "balanceAfter": 151
+      },
+      {
+        "id": 1762971740029,
+        "date": "2025-11-12T18:22:20.029Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 151,
+        "balanceAfter": 152
+      },
+      {
+        "id": 1762971740175,
+        "date": "2025-11-12T18:22:20.175Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 152,
+        "balanceAfter": 153
+      },
+      {
+        "id": 1762971759465,
+        "date": "2025-11-12T18:22:39.465Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 153,
+        "balanceAfter": 154
+      },
+      {
+        "id": 1762971759502,
+        "date": "2025-11-12T18:22:39.502Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 154,
+        "balanceAfter": 155
+      },
+      {
+        "id": 1762971778846,
+        "date": "2025-11-12T18:22:58.846Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 155,
+        "balanceAfter": 156
+      },
+      {
+        "id": 1762971778925,
+        "date": "2025-11-12T18:22:58.925Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 156,
+        "balanceAfter": 157
+      },
+      {
+        "id": 1762971779098,
+        "date": "2025-11-12T18:22:59.098Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 157,
+        "balanceAfter": 158
+      },
+      {
+        "id": 1762971804512,
+        "date": "2025-11-12T18:23:24.512Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 158,
+        "balanceAfter": 159
+      },
+      {
+        "id": 1762971818121,
+        "date": "2025-11-12T18:23:38.121Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 159,
+        "balanceAfter": 160
+      },
+      {
+        "id": 1762971818348,
+        "date": "2025-11-12T18:23:38.348Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 160,
+        "balanceAfter": 161
+      },
+      {
+        "id": 1762971833321,
+        "date": "2025-11-12T18:23:53.321Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 161,
+        "balanceAfter": 162
+      },
+      {
+        "id": 1762971833540,
+        "date": "2025-11-12T18:23:53.540Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 162,
+        "balanceAfter": 163
+      },
+      {
+        "id": 1762971833617,
+        "date": "2025-11-12T18:23:53.617Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 163,
+        "balanceAfter": 164
+      },
+      {
+        "id": 1762971833686,
+        "date": "2025-11-12T18:23:53.686Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 164,
+        "balanceAfter": 165
+      },
+      {
+        "id": 1762971870482,
+        "date": "2025-11-12T18:24:30.482Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 165,
+        "balanceAfter": 166
+      },
+      {
+        "id": 1762971870679,
+        "date": "2025-11-12T18:24:30.679Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 166,
+        "balanceAfter": 167
+      },
+      {
+        "id": 1762971892807,
+        "date": "2025-11-12T18:24:52.807Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 167,
+        "balanceAfter": 168
+      },
+      {
+        "id": 1762972408394,
+        "date": "2025-11-12T18:33:28.394Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 168,
+        "balanceAfter": 169
+      },
+      {
+        "id": 1762972408558,
+        "date": "2025-11-12T18:33:28.558Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 169,
+        "balanceAfter": 170
+      },
+      {
+        "id": 1762972426002,
+        "date": "2025-11-12T18:33:46.002Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 170,
+        "balanceAfter": 171
+      },
+      {
+        "id": 1762972435853,
+        "date": "2025-11-12T18:33:55.853Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 171,
+        "balanceAfter": 172
+      },
+      {
+        "id": 1762972435961,
+        "date": "2025-11-12T18:33:55.961Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 172,
+        "balanceAfter": 173
+      },
+      {
+        "id": 1762972463117,
+        "date": "2025-11-12T18:34:23.117Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 173,
+        "balanceAfter": 174
+      },
+      {
+        "id": 1762972463123,
+        "date": "2025-11-12T18:34:23.123Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 174,
+        "balanceAfter": 175
+      },
+      {
+        "id": 1762972463232,
+        "date": "2025-11-12T18:34:23.232Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 175,
+        "balanceAfter": 176
+      },
+      {
+        "id": 1762972483154,
+        "date": "2025-11-12T18:34:43.154Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 176,
+        "balanceAfter": 177
+      },
+      {
+        "id": 1762972494123,
+        "date": "2025-11-12T18:34:54.123Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 177,
+        "balanceAfter": 178
+      },
+      {
+        "id": 1762972507441,
+        "date": "2025-11-12T18:35:07.441Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 178,
+        "balanceAfter": 179
+      },
+      {
+        "id": 1762972507572,
+        "date": "2025-11-12T18:35:07.572Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 179,
+        "balanceAfter": 180
+      },
+      {
+        "id": 1762972521189,
+        "date": "2025-11-12T18:35:21.189Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 180,
+        "balanceAfter": 181
+      },
+      {
+        "id": 1762972521414,
+        "date": "2025-11-12T18:35:21.414Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 181,
+        "balanceAfter": 182
+      },
+      {
+        "id": 1762972521559,
+        "date": "2025-11-12T18:35:21.559Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 182,
+        "balanceAfter": 183
+      },
+      {
+        "id": 1762972555607,
+        "date": "2025-11-12T18:35:55.607Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 183,
+        "balanceAfter": 184
+      },
+      {
+        "id": 1762972555668,
+        "date": "2025-11-12T18:35:55.668Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 184,
+        "balanceAfter": 185
+      },
+      {
+        "id": 1762972596277,
+        "date": "2025-11-12T18:36:36.277Z",
+        "amount": 1,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 185,
+        "balanceAfter": 186
+      }
+    ],
+    "createdAt": "2025-11-09T13:09:02.766Z",
+    "shields": 0,
+    "lastSteal": 0,
+    "stealCooldown": 0,
+    "lastFreeClaim": 1762970961618,
+    "animal": {
+      "level": 1,
+      "xp": 0,
+      "pens": [],
+      "inventory": {},
+      "season": "winter",
+      "seasonChangedAt": 1762693870362,
+      "totalRaised": 0,
+      "totalSold": 0,
+      "notifications": true,
+      "lastEventCheck": 1762693870362,
+      "dailyClaimed": false,
+      "friends": []
+    },
+    "gamePassword": "AA49C36C",
+    "gamePasswordExpiry": 1762972919320
+  },
+  "user_8403984783": {
+    "credits": 52,
+    "lastRequest": 0,
+    "transactions": [
+      {
+        "id": 1762694082191,
+        "date": "2025-11-09T13:14:42.191Z",
+        "amount": 34,
+        "type": "earn",
+        "description": "himshy ถูกจับขณะปล้น - ได้รับค่าปรับ",
+        "balanceBefore": 15,
+        "balanceAfter": 49
+      },
+      {
+        "id": 1762843443076,
+        "date": "2025-11-11T06:44:03.076Z",
+        "amount": 50,
+        "type": "earn",
+        "description": "By ถูกจับขณะปล้น - ได้รับค่าปรับ",
+        "balanceBefore": 49,
+        "balanceAfter": 99
+      },
+      {
+        "id": 1762913391608,
+        "date": "2025-11-12T02:09:51.608Z",
+        "amount": -47,
+        "type": "spend",
+        "description": "ถูก Zero ขโมยเครดิต",
+        "balanceBefore": 99,
+        "balanceAfter": 52
+      }
+    ],
+    "createdAt": "2025-11-09T13:14:42.184Z",
+    "shields": 0,
+    "lastSteal": 0,
+    "stealCooldown": 0
+  },
+  "user_7628743485": {
+    "credits": 15,
+    "lastRequest": 0,
+    "transactions": [
+      {
+        "id": 1762725264111,
+        "date": "2025-11-09T21:54:24.111Z",
+        "amount": 15,
+        "type": "earn",
+        "description": "เครดิตเริ่มต้น",
+        "balanceBefore": 0,
+        "balanceAfter": 15
+      }
+    ],
+    "createdAt": "2025-11-09T21:54:24.111Z",
+    "shields": 0,
+    "lastSteal": 0,
+    "stealCooldown": 0
+  },
+  "user_8047723683": {
+    "credits": 60,
+    "lastRequest": 0,
+    "transactions": [
+      {
+        "id": 1762741111081,
+        "date": "2025-11-10T02:18:31.081Z",
+        "amount": 15,
+        "type": "earn",
+        "description": "เครดิตเริ่มต้น",
+        "balanceBefore": 0,
+        "balanceAfter": 15
+      },
+      {
+        "id": 1762741111087,
+        "date": "2025-11-10T02:18:31.087Z",
+        "amount": 59,
+        "type": "earn",
+        "description": "",
+        "balanceBefore": 15,
+        "balanceAfter": 74
+      },
+      {
+        "id": 1762828342747,
+        "date": "2025-11-11T02:32:22.747Z",
+        "amount": -14,
+        "type": "stolen",
+        "description": "ถูก 8227509553 ขโมย",
+        "balanceBefore": 74,
+        "balanceAfter": 60
+      }
+    ],
+    "createdAt": "2025-11-10T02:18:31.081Z",
+    "shields": 0,
+    "lastSteal": 0,
+    "stealCooldown": 0,
+    "farm": {
+      "level": 1,
+      "xp": 0,
+      "plots": [],
+      "maxPlots": 2,
+      "inventory": {},
+      "season": "fall",
+      "seasonChangedAt": 1762741260093,
+      "totalHarvest": 0,
+      "totalSold": 0
+    },
+    "equipment": {}
+  },
+  "user_8243852984": {
+    "credits": 74,
+    "lastRequest": 0,
+    "transactions": [
+      {
+        "id": 1762744732608,
+        "date": "2025-11-10T03:18:52.608Z",
+        "amount": 15,
+        "type": "earn",
+        "description": "เครดิตเริ่มต้น",
+        "balanceBefore": 0,
+        "balanceAfter": 15
+      },
+      {
+        "id": 1762744732616,
+        "date": "2025-11-10T03:18:52.616Z",
+        "amount": 59,
+        "type": "earn",
+        "description": "",
+        "balanceBefore": 15,
+        "balanceAfter": 74
+      }
+    ],
+    "createdAt": "2025-11-10T03:18:52.608Z",
+    "shields": 0,
+    "lastSteal": 0,
+    "stealCooldown": 0
+  },
+  "user_6292855167": {
+    "credits": 21,
+    "lastRequest": 0,
+    "transactions": [
+      {
+        "id": 1762755917404,
+        "date": "2025-11-10T06:25:17.404Z",
+        "amount": 15,
+        "type": "earn",
+        "description": "เครดิตเริ่มต้น",
+        "balanceBefore": 0,
+        "balanceAfter": 15
+      },
+      {
+        "id": 1762755917411,
+        "date": "2025-11-10T06:25:17.411Z",
+        "amount": 59,
+        "type": "earn",
+        "description": "",
+        "balanceBefore": 15,
+        "balanceAfter": 74
+      },
+      {
+        "id": 1762756144335,
+        "date": "2025-11-10T06:29:04.335Z",
+        "amount": -63,
+        "type": "spend",
+        "description": "โดนจับขณะปล้น arnon - ต้องจ่ายค่าปรับ",
+        "balanceBefore": 84,
+        "balanceAfter": 21
+      }
+    ],
+    "createdAt": "2025-11-10T06:25:17.404Z",
+    "shields": 0,
+    "lastSteal": 1762756144327,
+    "stealCooldown": 1762774144327,
+    "lastFreeClaim": 1762755936084
+  },
+  "user_8358862790": {
+    "credits": 40,
+    "lastRequest": 0,
+    "transactions": [
+      {
+        "id": 1762885274368,
+        "date": "2025-11-11T18:21:14.368Z",
+        "amount": 15,
+        "type": "earn",
+        "description": "เครดิตเริ่มต้น",
+        "balanceBefore": 0,
+        "balanceAfter": 15
+      },
+      {
+        "id": 1762885274380,
+        "date": "2025-11-11T18:21:14.380Z",
+        "amount": 59,
+        "type": "earn",
+        "description": "",
+        "balanceBefore": 15,
+        "balanceAfter": 74
+      },
+      {
+        "id": 1762885414142,
+        "date": "2025-11-11T18:23:34.142Z",
+        "amount": -44,
+        "type": "spend",
+        "description": "โดนจับขณะปล้น ดนัย - ต้องจ่ายค่าปรับ",
+        "balanceBefore": 84,
+        "balanceAfter": 40
+      }
+    ],
+    "createdAt": "2025-11-11T18:21:14.368Z",
+    "shields": 0,
+    "lastSteal": 1762885414133,
+    "stealCooldown": 1762903414133,
+    "lastFreeClaim": 1762885303494
+  },
+  "user_8279774692": {
+    "credits": 52,
+    "lastRequest": 0,
+    "transactions": [
+      {
+        "id": 1762885386097,
+        "date": "2025-11-11T18:23:06.097Z",
+        "amount": 15,
+        "type": "earn",
+        "description": "เครดิตเริ่มต้น",
+        "balanceBefore": 0,
+        "balanceAfter": 15
+      },
+      {
+        "id": 1762885386106,
+        "date": "2025-11-11T18:23:06.106Z",
+        "amount": 59,
+        "type": "earn",
+        "description": "",
+        "balanceBefore": 15,
+        "balanceAfter": 74
+      },
+      {
+        "id": 1762885395513,
+        "date": "2025-11-11T18:23:15.513Z",
+        "amount": 23,
+        "type": "earn",
+        "description": "ขโมยเครดิตจาก Gd",
+        "balanceBefore": 74,
+        "balanceAfter": 97
+      },
+      {
+        "id": 1762885414146,
+        "date": "2025-11-11T18:23:34.146Z",
+        "amount": 44,
+        "type": "earn",
+        "description": "เปเป้ ถูกจับขณะปล้น - ได้รับค่าปรับ",
+        "balanceBefore": 107,
+        "balanceAfter": 151
+      },
+      {
+        "id": 1762885549529,
+        "date": "2025-11-11T18:25:49.529Z",
+        "amount": -83,
+        "type": "spend",
+        "description": "ถูก ใฟม่ ขโมยเครดิต",
+        "balanceBefore": 151,
+        "balanceAfter": 68
+      },
+      {
+        "id": 1762911815233,
+        "date": "2025-11-12T01:43:35.233Z",
+        "amount": -28,
+        "type": "spend",
+        "description": "โดนจับขณะปล้น Gd - ต้องจ่ายค่าปรับ",
+        "balanceBefore": 68,
+        "balanceAfter": 40
+      },
+      {
+        "id": 1762942901297,
+        "date": "2025-11-12T10:21:41.297Z",
+        "amount": 5,
+        "type": "earn",
+        "description": "ขโมยเครดิตจาก Gd",
+        "balanceBefore": 40,
+        "balanceAfter": 45
+      },
+      {
+        "id": 1762942954844,
+        "date": "2025-11-12T10:22:34.844Z",
+        "amount": -3,
+        "type": "spend",
+        "description": "ถูก ใฟม่ ขโมยเครดิต",
+        "balanceBefore": 55,
+        "balanceAfter": 52
+      }
+    ],
+    "createdAt": "2025-11-11T18:23:06.097Z",
+    "shields": 0,
+    "lastSteal": 1762942901287,
+    "stealCooldown": 1762960901287,
+    "lastFreeClaim": 1762942943037
+  },
+  "user_7439583791": {
+    "credits": 33,
+    "lastRequest": 1762912084184,
+    "transactions": [
+      {
+        "id": 1762885485634,
+        "date": "2025-11-11T18:24:45.634Z",
+        "amount": 15,
+        "type": "earn",
+        "description": "เครดิตเริ่มต้น",
+        "balanceBefore": 0,
+        "balanceAfter": 15
+      },
+      {
+        "id": 1762885485641,
+        "date": "2025-11-11T18:24:45.641Z",
+        "amount": 59,
+        "type": "earn",
+        "description": "",
+        "balanceBefore": 15,
+        "balanceAfter": 74
+      },
+      {
+        "id": 1762885549526,
+        "date": "2025-11-11T18:25:49.526Z",
+        "amount": 83,
+        "type": "earn",
+        "description": "ขโมยเครดิตจาก ดนัย",
+        "balanceBefore": 84,
+        "balanceAfter": 167
+      },
+      {
+        "id": 1762911714009,
+        "date": "2025-11-12T01:41:54.009Z",
+        "amount": 46,
+        "type": "earn",
+        "description": "ขโมยเครดิตจาก Gd",
+        "balanceBefore": 167,
+        "balanceAfter": 213
+      },
+      {
+        "id": 1762942954840,
+        "date": "2025-11-12T10:22:34.840Z",
+        "amount": 3,
+        "type": "earn",
+        "description": "ขโมยเครดิตจาก ดนัย",
+        "balanceBefore": 30,
+        "balanceAfter": 33
+      }
+    ],
+    "createdAt": "2025-11-11T18:24:45.634Z",
+    "shields": 0,
+    "lastSteal": 1762942954829,
+    "stealCooldown": 1762960954829,
+    "lastFreeClaim": 1762942932060
+  },
+  "user_8392612545": {
+    "credits": 10,
+    "lastRequest": 0,
+    "lastFreeClaim": 1763115253947,
+    "shields": 1,
+    "shieldExpiry": 1763201715031,
+    "transactions": [
+      {
+        "id": 1763115315040,
+        "date": "2025-11-14T10:15:15.040Z",
+        "amount": -20,
+        "type": "spend",
+        "description": "ซื้อโล่ป้องกัน 1 อัน",
+        "balanceBefore": 30,
+        "balanceAfter": 10
+      }
+    ]
+  },
+  "user_8260214781": {
+    "credits": 10,
+    "lastRequest": 0,
+    "transactions": [
+      {
+        "id": 1762969463286,
+        "date": "2025-11-12T17:44:23.286Z",
+        "amount": 15,
+        "type": "earn",
+        "description": "เครดิตเริ่มต้น",
+        "balanceBefore": 0,
+        "balanceAfter": 15
+      },
+      {
+        "id": 1762969463295,
+        "date": "2025-11-12T17:44:23.295Z",
+        "amount": 59,
+        "type": "earn",
+        "description": "",
+        "balanceBefore": 15,
+        "balanceAfter": 74
+      }
+    ],
+    "createdAt": "2025-11-12T17:44:23.286Z",
+    "shields": 0,
+    "lastSteal": 0,
+    "stealCooldown": 0,
+    "lastFreeClaim": 1762972013592
+  },
+  "user_8169473403": {
+    "credits": 84,
+    "lastRequest": 0,
+    "transactions": [
+      {
+        "id": 1763039710964,
+        "date": "2025-11-13T13:15:10.964Z",
+        "amount": 15,
+        "type": "earn",
+        "description": "เครดิตเริ่มต้น",
+        "balanceBefore": 0,
+        "balanceAfter": 15
+      },
+      {
+        "id": 1763039710981,
+        "date": "2025-11-13T13:15:10.981Z",
+        "amount": 59,
+        "type": "earn",
+        "description": "",
+        "balanceBefore": 15,
+        "balanceAfter": 74
+      }
+    ],
+    "createdAt": "2025-11-13T13:15:10.964Z",
+    "shields": 0,
+    "lastSteal": 0,
+    "stealCooldown": 0,
+    "lastFreeClaim": 1763039943267,
+    "gamePassword": "DBD50156",
+    "gamePasswordExpiry": 1763044162949
+  },
+  "user_17669749": {
+    "credits": 15,
+    "lastRequest": 0,
+    "transactions": [],
+    "createdAt": "2025-11-14T00:57:00.734Z",
+    "gamePassword": null,
+    "gamePasswordExpiry": 0
+  },
+  "user_7170124480": {
+    "credits": 29,
+    "lastRequest": 0,
+    "transactions": [
+      {
+        "id": 1763087145578,
+        "date": "2025-11-14T02:25:45.578Z",
+        "amount": 15,
+        "type": "earn",
+        "description": "เครดิตเริ่มต้น",
+        "balanceBefore": 0,
+        "balanceAfter": 15
+      },
+      {
+        "id": 1763087145591,
+        "date": "2025-11-14T02:25:45.591Z",
+        "amount": 59,
+        "type": "earn",
+        "description": "",
+        "balanceBefore": 15,
+        "balanceAfter": 74
+      },
+      {
+        "id": 1763111464848,
+        "date": "2025-11-14T09:11:04.848Z",
+        "amount": -55,
+        "type": "spend",
+        "description": "ถูก JANRONG ขโมยเครดิต",
+        "balanceBefore": 84,
+        "balanceAfter": 29
+      }
+    ],
+    "createdAt": "2025-11-14T02:25:45.578Z",
+    "shields": 0,
+    "lastSteal": 0,
+    "stealCooldown": 0,
+    "lastFreeClaim": 1763107021113
+  },
+  "user_6207995807": {
+    "credits": 84,
+    "lastRequest": 0,
+    "transactions": [
+      {
+        "id": 1763109097963,
+        "date": "2025-11-14T08:31:37.963Z",
+        "amount": 15,
+        "type": "earn",
+        "description": "เครดิตเริ่มต้น",
+        "balanceBefore": 0,
+        "balanceAfter": 15
+      },
+      {
+        "id": 1763109097977,
+        "date": "2025-11-14T08:31:37.977Z",
+        "amount": 59,
+        "type": "earn",
+        "description": "",
+        "balanceBefore": 15,
+        "balanceAfter": 74
+      }
+    ],
+    "createdAt": "2025-11-14T08:31:37.963Z",
+    "shields": 0,
+    "lastSteal": 0,
+    "stealCooldown": 0,
+    "lastFreeClaim": 1763109318107
+  },
+  "user_7809914597": {
+    "credits": 15194,
+    "lastRequest": 1763212953674,
+    "transactions": [
+      {
+        "id": 1763118685871,
+        "date": "2025-11-14T11:11:25.871Z",
+        "amount": 36,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 39411,
+        "balanceAfter": 39447
+      },
+      {
+        "id": 1763118686170,
+        "date": "2025-11-14T11:11:26.170Z",
+        "amount": 36,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 39447,
+        "balanceAfter": 39483
+      },
+      {
+        "id": 1763118686619,
+        "date": "2025-11-14T11:11:26.619Z",
+        "amount": 36,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 39483,
+        "balanceAfter": 39519
+      },
+      {
+        "id": 1763118686911,
+        "date": "2025-11-14T11:11:26.911Z",
+        "amount": 36,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 39519,
+        "balanceAfter": 39555
+      },
+      {
+        "id": 1763118687366,
+        "date": "2025-11-14T11:11:27.366Z",
+        "amount": 36,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 39555,
+        "balanceAfter": 39591
+      },
+      {
+        "id": 1763118687670,
+        "date": "2025-11-14T11:11:27.670Z",
+        "amount": 36,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 39591,
+        "balanceAfter": 39627
+      },
+      {
+        "id": 1763118688149,
+        "date": "2025-11-14T11:11:28.149Z",
+        "amount": 36,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 39627,
+        "balanceAfter": 39663
+      },
+      {
+        "id": 1763118688438,
+        "date": "2025-11-14T11:11:28.438Z",
+        "amount": 36,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 39663,
+        "balanceAfter": 39699
+      },
+      {
+        "id": 1763118688919,
+        "date": "2025-11-14T11:11:28.919Z",
+        "amount": 37,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 39699,
+        "balanceAfter": 39736
+      },
+      {
+        "id": 1763118689208,
+        "date": "2025-11-14T11:11:29.208Z",
+        "amount": 37,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 39736,
+        "balanceAfter": 39773
+      },
+      {
+        "id": 1763118689677,
+        "date": "2025-11-14T11:11:29.677Z",
+        "amount": 37,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 39773,
+        "balanceAfter": 39810
+      },
+      {
+        "id": 1763118689987,
+        "date": "2025-11-14T11:11:29.987Z",
+        "amount": 37,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 39810,
+        "balanceAfter": 39847
+      },
+      {
+        "id": 1763118690510,
+        "date": "2025-11-14T11:11:30.510Z",
+        "amount": 37,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 39847,
+        "balanceAfter": 39884
+      },
+      {
+        "id": 1763118690859,
+        "date": "2025-11-14T11:11:30.859Z",
+        "amount": 37,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 39884,
+        "balanceAfter": 39921
+      },
+      {
+        "id": 1763118691291,
+        "date": "2025-11-14T11:11:31.291Z",
+        "amount": 37,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 39921,
+        "balanceAfter": 39958
+      },
+      {
+        "id": 1763118691578,
+        "date": "2025-11-14T11:11:31.578Z",
+        "amount": 37,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 39958,
+        "balanceAfter": 39995
+      },
+      {
+        "id": 1763118691950,
+        "date": "2025-11-14T11:11:31.950Z",
+        "amount": 37,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 39995,
+        "balanceAfter": 40032
+      },
+      {
+        "id": 1763118692237,
+        "date": "2025-11-14T11:11:32.237Z",
+        "amount": 37,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 40032,
+        "balanceAfter": 40069
+      },
+      {
+        "id": 1763118692631,
+        "date": "2025-11-14T11:11:32.631Z",
+        "amount": 38,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 40069,
+        "balanceAfter": 40107
+      },
+      {
+        "id": 1763118692878,
+        "date": "2025-11-14T11:11:32.878Z",
+        "amount": 38,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 40107,
+        "balanceAfter": 40145
+      },
+      {
+        "id": 1763118693271,
+        "date": "2025-11-14T11:11:33.271Z",
+        "amount": 38,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 40145,
+        "balanceAfter": 40183
+      },
+      {
+        "id": 1763118693589,
+        "date": "2025-11-14T11:11:33.589Z",
+        "amount": 38,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 40183,
+        "balanceAfter": 40221
+      },
+      {
+        "id": 1763118694101,
+        "date": "2025-11-14T11:11:34.101Z",
+        "amount": 38,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 40221,
+        "balanceAfter": 40259
+      },
+      {
+        "id": 1763118694419,
+        "date": "2025-11-14T11:11:34.419Z",
+        "amount": 38,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 40259,
+        "balanceAfter": 40297
+      },
+      {
+        "id": 1763118694939,
+        "date": "2025-11-14T11:11:34.939Z",
+        "amount": 38,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 40297,
+        "balanceAfter": 40335
+      },
+      {
+        "id": 1763118695260,
+        "date": "2025-11-14T11:11:35.260Z",
+        "amount": 38,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 40335,
+        "balanceAfter": 40373
+      },
+      {
+        "id": 1763118695760,
+        "date": "2025-11-14T11:11:35.760Z",
+        "amount": 38,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 40373,
+        "balanceAfter": 40411
+      },
+      {
+        "id": 1763118696079,
+        "date": "2025-11-14T11:11:36.079Z",
+        "amount": 38,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 40411,
+        "balanceAfter": 40449
+      },
+      {
+        "id": 1763118696601,
+        "date": "2025-11-14T11:11:36.601Z",
+        "amount": 39,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 40449,
+        "balanceAfter": 40488
+      },
+      {
+        "id": 1763118696930,
+        "date": "2025-11-14T11:11:36.930Z",
+        "amount": 39,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 40488,
+        "balanceAfter": 40527
+      },
+      {
+        "id": 1763118697428,
+        "date": "2025-11-14T11:11:37.428Z",
+        "amount": 39,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 40527,
+        "balanceAfter": 40566
+      },
+      {
+        "id": 1763118697751,
+        "date": "2025-11-14T11:11:37.751Z",
+        "amount": 39,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 40566,
+        "balanceAfter": 40605
+      },
+      {
+        "id": 1763118698251,
+        "date": "2025-11-14T11:11:38.251Z",
+        "amount": 39,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 40605,
+        "balanceAfter": 40644
+      },
+      {
+        "id": 1763118698619,
+        "date": "2025-11-14T11:11:38.619Z",
+        "amount": 39,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 40644,
+        "balanceAfter": 40683
+      },
+      {
+        "id": 1763118699120,
+        "date": "2025-11-14T11:11:39.120Z",
+        "amount": 39,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 40683,
+        "balanceAfter": 40722
+      },
+      {
+        "id": 1763118699459,
+        "date": "2025-11-14T11:11:39.459Z",
+        "amount": 39,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 40722,
+        "balanceAfter": 40761
+      },
+      {
+        "id": 1763118699959,
+        "date": "2025-11-14T11:11:39.959Z",
+        "amount": 39,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 40761,
+        "balanceAfter": 40800
+      },
+      {
+        "id": 1763118700318,
+        "date": "2025-11-14T11:11:40.318Z",
+        "amount": 39,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 40800,
+        "balanceAfter": 40839
+      },
+      {
+        "id": 1763118700799,
+        "date": "2025-11-14T11:11:40.799Z",
+        "amount": 40,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 40839,
+        "balanceAfter": 40879
+      },
+      {
+        "id": 1763118702746,
+        "date": "2025-11-14T11:11:42.746Z",
+        "amount": 40,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 40879,
+        "balanceAfter": 40919
+      },
+      {
+        "id": 1763118703170,
+        "date": "2025-11-14T11:11:43.170Z",
+        "amount": 40,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 40919,
+        "balanceAfter": 40959
+      },
+      {
+        "id": 1763118703456,
+        "date": "2025-11-14T11:11:43.456Z",
+        "amount": 40,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 40959,
+        "balanceAfter": 40999
+      },
+      {
+        "id": 1763118703870,
+        "date": "2025-11-14T11:11:43.870Z",
+        "amount": 40,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 40999,
+        "balanceAfter": 41039
+      },
+      {
+        "id": 1763118704198,
+        "date": "2025-11-14T11:11:44.198Z",
+        "amount": 40,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 41039,
+        "balanceAfter": 41079
+      },
+      {
+        "id": 1763118704671,
+        "date": "2025-11-14T11:11:44.671Z",
+        "amount": 40,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 41079,
+        "balanceAfter": 41119
+      },
+      {
+        "id": 1763118704998,
+        "date": "2025-11-14T11:11:44.998Z",
+        "amount": 40,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 41119,
+        "balanceAfter": 41159
+      },
+      {
+        "id": 1763118705480,
+        "date": "2025-11-14T11:11:45.480Z",
+        "amount": 40,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 41159,
+        "balanceAfter": 41199
+      },
+      {
+        "id": 1763118705809,
+        "date": "2025-11-14T11:11:45.809Z",
+        "amount": 40,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 41199,
+        "balanceAfter": 41239
+      },
+      {
+        "id": 1763118706290,
+        "date": "2025-11-14T11:11:46.290Z",
+        "amount": 41,
+        "type": "earn",
+        "description": "ขายทองจากเกม",
+        "balanceBefore": 41239,
+        "balanceAfter": 41280
+      },
+      {
+        "id": 1763200583711,
+        "date": "2025-11-15T09:56:23.711Z",
+        "amount": -27,
+        "type": "spend",
+        "description": "โดนจับขณะปล้น Kan - ต้องจ่ายค่าปรับ",
+        "balanceBefore": 15883,
+        "balanceAfter": 15856
+      }
+    ],
+    "createdAt": "2025-11-14T09:42:36.512Z",
+    "shields": 4,
+    "lastSteal": 1763200583692,
+    "stealCooldown": 1763218583692,
+    "lastFreeClaim": 1763124996357,
+    "gamePassword": "6EA6B01C",
+    "gamePasswordExpiry": 1763120260189,
+    "shieldExpiry": 1763269456617
+  },
+  "user_7263641733": {
+    "credits": 74,
+    "lastRequest": 0,
+    "transactions": [
+      {
+        "id": 1763117654360,
+        "date": "2025-11-14T10:54:14.360Z",
+        "amount": 15,
+        "type": "earn",
+        "description": "เครดิตเริ่มต้น",
+        "balanceBefore": 0,
+        "balanceAfter": 15
+      },
+      {
+        "id": 1763117654376,
+        "date": "2025-11-14T10:54:14.376Z",
+        "amount": 59,
+        "type": "earn",
+        "description": "",
+        "balanceBefore": 15,
+        "balanceAfter": 74
+      }
+    ],
+    "createdAt": "2025-11-14T10:54:14.360Z",
+    "shields": 0,
+    "lastSteal": 0,
+    "stealCooldown": 0,
+    "gamePassword": "0691735A",
+    "gamePasswordExpiry": 1763119600192
+  }
+}

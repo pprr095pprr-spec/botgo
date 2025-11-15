@@ -1,0 +1,212 @@
+{
+  "user_8227509553": {
+    "accountNumber": 5966711925,
+    "balance": 5980,
+    "waitingForAction": null,
+    "tempData": {}
+  },
+  "user_870430290": {
+    "accountNumber": 5226700853,
+    "balance": 0,
+    "waitingForAction": null,
+    "tempData": {}
+  },
+  "user_7458195960": {
+    "accountNumber": 6760353213,
+    "balance": 0,
+    "waitingForAction": null,
+    "tempData": {}
+  },
+  "user_8114646575": {
+    "accountNumber": 7621701167,
+    "balance": 303,
+    "waitingForAction": null,
+    "tempData": {}
+  },
+  "user_1184906885": {
+    "accountNumber": 5178109689,
+    "balance": 0,
+    "waitingForAction": null,
+    "tempData": {}
+  },
+  "user_7010641773": {
+    "accountNumber": 1960861905,
+    "balance": 0,
+    "waitingForAction": null,
+    "tempData": {}
+  },
+  "user_1927551695": {
+    "accountNumber": 1704940049,
+    "balance": 0,
+    "waitingForAction": null,
+    "tempData": {}
+  },
+  "user_7843869811": {
+    "accountNumber": 4297316004,
+    "balance": 0,
+    "waitingForAction": null,
+    "tempData": {}
+  },
+  "user_8016010893": {
+    "accountNumber": 2587535932,
+    "balance": 396,
+    "waitingForAction": null,
+    "tempData": {}
+  },
+  "user_7116565936": {
+    "accountNumber": 5573845646,
+    "balance": 261,
+    "waitingForAction": null,
+    "tempData": {}
+  },
+  "user_7491991791": {
+    "accountNumber": 7072994687,
+    "balance": 0,
+    "waitingForAction": null,
+    "tempData": {}
+  },
+  "user_8492803886": {
+    "accountNumber": 2313112994,
+    "balance": 0,
+    "waitingForAction": null,
+    "tempData": {}
+  },
+  "user_5085338360": {
+    "accountNumber": 8445497144,
+    "balance": 0,
+    "waitingForAction": null,
+    "tempData": {}
+  },
+  "user_6270729568": {
+    "accountNumber": 4397979616,
+    "balance": 0,
+    "waitingForAction": null,
+    "tempData": {}
+  },
+  "user_7294448233": {
+    "accountNumber": 7925893188,
+    "balance": 0,
+    "waitingForAction": null,
+    "tempData": {}
+  },
+  "user_7107704233": {
+    "accountNumber": 8686943451,
+    "balance": 0,
+    "waitingForAction": null,
+    "tempData": {}
+  },
+  "user_7347385100": {
+    "accountNumber": 6425019312,
+    "balance": 32631,
+    "waitingForAction": null,
+    "tempData": {}
+  },
+  "user_7879689268": {
+    "accountNumber": 5044010100,
+    "balance": 0,
+    "waitingForAction": null,
+    "tempData": {}
+  },
+  "user_7624569509": {
+    "accountNumber": 5315469868,
+    "balance": 0,
+    "waitingForAction": null,
+    "tempData": {}
+  },
+  "user_7066129123": {
+    "accountNumber": 6160948653,
+    "balance": 0,
+    "waitingForAction": null,
+    "tempData": {}
+  },
+  "user_1766974918": {
+    "accountNumber": 8060461339,
+    "balance": 54700,
+    "waitingForAction": null,
+    "tempData": {}
+  },
+  "user_5868570215": {
+    "accountNumber": 5734310271,
+    "balance": 0,
+    "waitingForAction": null,
+    "tempData": {}
+  },
+  "user_6834903436": {
+    "accountNumber": 9527332455,
+    "balance": 0,
+    "waitingForAction": null,
+    "tempData": {}
+  },
+  "user_7219800330": {
+    "accountNumber": 6896795966,
+    "balance": 0,
+    "waitingForAction": null,
+    "tempData": {}
+  },
+  "user_7878427806": {
+    "accountNumber": 1221657766,
+    "balance": 0,
+    "waitingForAction": null,
+    "tempData": {}
+  },
+  "user_5272900472": {
+    "accountNumber": 3745836494,
+    "balance": 20000,
+    "waitingForAction": null,
+    "tempData": {}
+  },
+  "user_8047723683": {
+    "accountNumber": 2086931287,
+    "balance": 0,
+    "waitingForAction": null,
+    "tempData": {}
+  },
+  "user_7439583791": {
+    "accountNumber": 2437462145,
+    "balance": 0,
+    "waitingForAction": null,
+    "tempData": {}
+  },
+  "user_8392612545": {
+    "accountNumber": 5885011189,
+    "balance": 0,
+    "waitingForAction": null,
+    "tempData": {}
+  },
+  "user_2072093753": {
+    "accountNumber": 4042423884,
+    "balance": 0,
+    "waitingForAction": null,
+    "tempData": {}
+  },
+  "user_8260214781": {
+    "accountNumber": 9047205302,
+    "balance": 73,
+    "waitingForAction": "transfer_account",
+    "tempData": {}
+  },
+  "user_8169473403": {
+    "accountNumber": 5935282686,
+    "balance": 0,
+    "waitingForAction": null,
+    "tempData": {}
+  },
+  "user_7983134340": {
+    "accountNumber": 8717827062,
+    "balance": 1319,
+    "waitingForAction": null,
+    "tempData": {}
+  },
+  "user_7809914597": {
+    "accountNumber": 4724613476,
+    "balance": 24750,
+    "waitingForAction": "transfer_account",
+    "tempData": {}
+  },
+  "user_7979301895": {
+    "accountNumber": 2434095931,
+    "balance": 100,
+    "waitingForAction": null,
+    "tempData": {}
+  }
+}
